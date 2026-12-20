@@ -87,6 +87,18 @@ and negative interpretations. Raw data is in
 
 ![Scheduling chart](experiments/scheduling.svg)
 
+
+### Real-API experiments (DeepSeek)
+
+Pilot and v2 runs on CI-failure triage are recorded with raw traces in
+[`experiments/api/`](experiments/api/), including the full process journal.
+Headline so far: pure per-lane SIMT does **not** beat a strong concurrent
+baseline on hosted APIs; packed classification is structurally cheaper on
+short same-schema items; a hybrid (packed classify -> masked/coalesced
+evidence -> per-lane revise) is the best cost/quality compromise found.
+See [`experiments/api/v2_results.md`](experiments/api/v2_results.md) and
+[`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md).
+
 ## Repository map
 
 - [`docs/spec.md`](docs/spec.md) — execution model and instruction semantics

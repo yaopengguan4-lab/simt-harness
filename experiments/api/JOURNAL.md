@@ -135,3 +135,17 @@ under the wording cap, mechanism honestly stated as: the packed
 evidence/revise stage costs more per strict success than it returns
 in this workload. Total experiment-4 cost RMB 2.4334 of RMB 4.2 cap.
 Hosted-API line sealed; next step if any is local inference.
+
+## Experiment 5 (A+B): shuffle quality wins scoped, scheduling fails
+
+Proposition corrected by user: prove a SIMT architecture can be superior
+under hosted APIs; rounds 1-4 falsified naive forms only. A: chunked
+stage-1 -> barrier -> code-reduce digest -> shuffle into stage-2.
+S strict 0.628 vs S-noshuffle 0.274 (+35.4pp, CI [+25.1,+45.3]pp, cost
+ratio 1.003), placebo 0.321, self-consistency 0.179. Preregistered
+success, scoped: warps clustered by truth file (purity 0.348), negative
+control gain only +5.6pp; effect depends on lane relatedness.
+B: RPM120/TPM60K gateway, S throughput 61.1/min vs D 51.5 (ratio 1.186
+< 1.20 gate) and quality gate vs C (0.310) failed; scheduling superiority
+not established. Conservative spend ~RMB 8.3-8.6 cap; actual balance
+9.38 -> 5.32. Details v5_results.md.

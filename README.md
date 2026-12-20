@@ -58,16 +58,43 @@ the semantics can be tested without network access or API keys.
 
 ```bash
 python3 examples/review_kernel.py
+python3 experiments/run_all.py
 python3 -m unittest discover -s tests -v
 ```
+
+## Experiments
+
+Four deterministic simulator/cost-model experiments are included. They do not
+call a real model; they identify where SIMT semantics help, where they hurt,
+and what a real-model benchmark must falsify.
+
+- **Divergence:** at 16/32 lanes entering a conditional tool path, occupancy
+  is 0.900 with 16 masked lane-instructions.
+- **Coalescing:** physical tool calls equal unique arguments in the exact-match
+  model; 32 lanes requesting one unique argument collapse to 1 physical call.
+- **Shared prefix:** with 4,000 uniform tokens and 250 lane tokens at 32
+  lanes, SIMT accounting uses 12,000 tokens vs 136,000 independent and 24,800
+  for a prompt-cache baseline. Prompt caching captures much of this benefit.
+- **Warp scheduling:** in a compute/wait discrete-event model, issue-slot
+  utilization rises from 23.1% with 1 resident warp to 100% by 6 resident
+  warps, after which the issue slot is the bottleneck.
+
+See [`experiments/results.md`](experiments/results.md) for charts, assumptions,
+and negative interpretations. Raw data is in
+[`experiments/results.csv`](experiments/results.csv).
+
+![Divergence chart](experiments/divergence.svg)
+
+![Scheduling chart](experiments/scheduling.svg)
 
 ## Repository map
 
 - [`docs/spec.md`](docs/spec.md) — execution model and instruction semantics
 - [`docs/benchmark.md`](docs/benchmark.md) — how to falsify the concept
+- [`experiments/`](experiments/) — validation experiments, data, and charts
 - [`simt_harness/`](simt_harness/) — deterministic simulator
 - [`examples/review_kernel.py`](examples/review_kernel.py) — end-to-end example
-- [`tests/`](tests/) — semantics tests
+- [`tests/`](tests/) — semantics and experiment tests
 
 ## Related work and distinction
 

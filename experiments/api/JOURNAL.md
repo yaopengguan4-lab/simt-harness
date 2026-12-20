@@ -149,3 +149,12 @@ B: RPM120/TPM60K gateway, S throughput 61.1/min vs D 51.5 (ratio 1.186
 < 1.20 gate) and quality gate vs C (0.310) failed; scheduling superiority
 not established. Conservative spend ~RMB 8.3-8.6 cap; actual balance
 9.38 -> 5.32. Details v5_results.md.
+
+## Experiment 6: de-oracle shuffle sealed
+Input-feature TF-IDF clustering reached purity 0.315 (pair rate 0.175,
+near oracle 0.352/0.268) on a new anti-leak 480 holdout (audit passed
+after one generator fix), yet S-in vs NS-in delta was -0.52pp
+(CI [-3.33,+2.08]pp, cost ratio 1.15). Preregistered verdict: SEALED.
+Purity from shared candidate templates is not root-cause relatedness;
+shuffle gain depends on oracle-grade relatedness. Conservative spend
+RMB 3.673/4.2. Details v6_results.md.

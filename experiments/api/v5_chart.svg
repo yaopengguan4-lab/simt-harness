@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="system-ui,sans-serif">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#263238">Experiment 5: shuffle wins quality, scheduling loses throughput</text>
+<text x="40" y="72" font-size="13" fill="#607d8b">480 hard-enriched cases, 2 repeats, DeepSeek Flash, strict = category+file+symbol</text>
+<text x="40" y="110" font-size="16" font-weight="700" fill="#263238">A. Shuffle/reduce strict rate (equal cost)</text>
+<text x="40" y="146" font-size="13" fill="#263238">S shuffle</text><rect x="230" y="130" width="389" height="22" rx="4" fill="#00C853"/><text x="629" y="146" font-size="13" font-weight="700" fill="#263238">0.628</text>
+<text x="40" y="182" font-size="13" fill="#263238">S-noshuffle</text><rect x="230" y="166" width="170" height="22" rx="4" fill="#29B6F6"/><text x="410" y="182" font-size="13" font-weight="700" fill="#263238">0.274</text>
+<text x="40" y="218" font-size="13" fill="#263238">Placebo digest</text><rect x="230" y="202" width="199" height="22" rx="4" fill="#FFCA28"/><text x="439" y="218" font-size="13" font-weight="700" fill="#263238">0.321</text>
+<text x="40" y="254" font-size="13" fill="#263238">Self-consistency x3</text><rect x="230" y="238" width="111" height="22" rx="4" fill="#FF8A65"/><text x="351" y="254" font-size="13" font-weight="700" fill="#263238">0.179</text>
+<text x="40" y="290" font-size="13" fill="#263238">D packed anchor</text><rect x="230" y="274" width="130" height="22" rx="4" fill="#90A4AE"/><text x="370" y="290" font-size="13" font-weight="700" fill="#263238">0.210</text>
+<text x="40" y="330" font-size="13" fill="#2e7d32" font-weight="700">+35.4pp, 95% CI [+25.1, +45.3]pp, cost ratio 1.003 — preregistered SUCCESS (scoped: related-lane warps)</text>
+<text x="40" y="370" font-size="16" font-weight="700" fill="#263238">B. Rate-limited strict/min (RPM120/TPM60K)</text>
+<text x="40" y="406" font-size="13" fill="#263238">S scheduler</text><rect x="230" y="390" width="489" height="22" rx="4" fill="#29B6F6"/><text x="729" y="406" font-size="13" font-weight="700" fill="#263238">61.1</text>
+<text x="40" y="442" font-size="13" fill="#263238">D packed serial</text><rect x="230" y="426" width="412" height="22" rx="4" fill="#90A4AE"/><text x="652" y="442" font-size="13" font-weight="700" fill="#263238">51.5</text>
+<text x="40" y="478" font-size="13" fill="#263238">C per-lane strong</text><rect x="230" y="462" width="105" height="22" rx="4" fill="#FF8A65"/><text x="345" y="478" font-size="13" font-weight="700" fill="#263238">13.1</text>
+<text x="40" y="505" font-size="13" fill="#c62828" font-weight="700">S/D = 1.186 &lt; 1.20 gate, quality gate fails — preregistered FAILURE</text></svg>

@@ -100,7 +100,9 @@ evidence -> per-lane revise) is the best cost/quality compromise found.
 
 ![Hybrid architecture](experiments/api/hybrid_architecture.svg)
 
-See [`experiments/api/v2_results.md`](experiments/api/v2_results.md) and
+![Experiment 3 chart](experiments/api/v3_chart.svg)
+
+Experiment 3 (320 cases, strict success) falsified the hybrid cost increment over packed+evidence; see [`experiments/api/v3_results.md`](experiments/api/v3_results.md). See also [`experiments/api/v2_results.md`](experiments/api/v2_results.md) and
 [`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md).
 
 ## Repository map

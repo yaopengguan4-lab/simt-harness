@@ -2,6 +2,23 @@
 
 ![Experiment 3 chart](v3_chart.svg)
 
+![Experiment 3 effect sizes: F/D cost per strict success 1.12 [1.07, 1.17], hybrid increment falsified.](v3_effects.svg)
+
+*Figure: preregistered effect sizes. n=320, 3 repeats, strict success = category + file + symbol.*
+
+![Experiment 3 slices: packed arms collapse on adversarial cases.](v3_slices.svg)
+
+*Figure: slice strict rates, fixed color scale 0-0.50.*
+
+![Mechanism ablations: mask removal raises cost per success; coalescing removal does not hurt with free tools.](mechanism_funnel.svg)
+
+*Figure: ablations, 160-case subset, 1 repeat, mechanism signal.*
+
+![Dataset composition and budget: RMB 5.46 of RMB 10 spent.](exp3_dataset_budget.svg)
+
+*Figure: dataset composition and budget, deviations disclosed below.*
+
+
 Pre-registration: [`../../docs/experiment-3-preregistration.md`](../../docs/experiment-3-preregistration.md)
 Dataset: `v3_dataset.json` (320 cases), SHA-256
 `5a105adc2e9d0ee381bc7ece2a1e05ac2ac7b9cd2b561b806ad23a4e263e2021`

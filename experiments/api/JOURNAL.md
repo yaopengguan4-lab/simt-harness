@@ -111,3 +111,27 @@ Pre-registered verdict: falsification of the hybrid cost increment over
 packed+evidence. F vs C strict cost/success ratio 0.64 (CI [0.58,0.72]).
 Mask ablation confirms mask saves cost; coalescing shows no monetary
 value with unpriced tools. Full report: `v3_results.md`.
+
+## 2026-12-21 — experiment 4 (last hosted-API round)
+
+Pre-registered in `docs/experiment-4-preregistration.md` before probe
+data, including last-round commitment and conclusion wording cap
+(selective escalation, no SIMT attribution). Multi-agent review had
+found the original G arm equal to D and priced-tool Q1 arithmetic;
+revised scheme: offline coalescing break-even (5% at RMB 0.000109/call,
+10% at RMB 0.000236/call; appendix only) plus confidence-gated G.
+
+Probe (stage-1 only, old 320 cases, 2 repeats, RMB 0.2707) passed the
+literal dual gate (AUC 1.0, tau=0.45) but degenerately: active
+stage-1 strict rate was 0.0052 (2 positives) and tau skipped 100% of
+active lanes, so G effectively never revises. Rules were not changed
+post hoc; degeneracy disclosed in `v4_results.md`.
+
+Main: fresh 480-case holdout (60/20/20, evidence-needed 40%, SHA-256
+`ca1a06969c3835df0e7e60ea387c49c8be3c9e0837dd2f99a48ae0422c6b5e3f`),
+D vs G, 3 repeats. G/D strict cost/success ratio 0.760
+(CI [0.750,0.769]), strict-rate diff -0.97pp; pre-registered success
+under the wording cap, mechanism honestly stated as: the packed
+evidence/revise stage costs more per strict success than it returns
+in this workload. Total experiment-4 cost RMB 2.4334 of RMB 4.2 cap.
+Hosted-API line sealed; next step if any is local inference.

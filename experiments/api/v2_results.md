@@ -1,5 +1,8 @@
 # Real-API experiment v2 results (DeepSeek)
 
+> Historical: v2 claim boundary superseded by experiment 3 (strict success). Hybrid architecture figure shows v2 numbers.
+
+
 ![V2 chart](v2_chart.svg)
 
 ![Hybrid architecture](hybrid_architecture.svg)

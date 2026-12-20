@@ -1,5 +1,8 @@
 # Real-API pilot results (DeepSeek)
 
+> Historical figure note: pilot-era charts; D here is packed without evidence stage. Current conclusions are in v3_results.md.
+
+
 ![Pilot chart](pilot_chart.svg)
 
 ![Design flow](design_flow.svg)

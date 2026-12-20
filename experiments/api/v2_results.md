@@ -1,5 +1,9 @@
 # Real-API experiment v2 results (DeepSeek)
 
+![V2 chart](v2_chart.svg)
+
+![Hybrid architecture](hybrid_architecture.svg)
+
 Date: 2026-12-21 (Asia/Shanghai). Model: `deepseek-flash`.
 96 harder CI-failure cases (half with distractor context), 3 repeats,
 arm order randomized per repeat, concurrency 16, physical tool latency

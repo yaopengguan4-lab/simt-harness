@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="38" font-size="21" font-weight="700" fill="#202124">Pilot: packed wins, pure SIMT ties the strong baseline</text>
+<text x="40" y="62" font-size="13" fill="#5f6368">64 cases, 1 repeat, DeepSeek deepseek-flash. B concurrent, C strong baseline, D packed, E SIMT-full</text>
+<text x="180.0" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="#202124">Makespan (s, lower better)</text>
+<line x1="58.0" y1="360" x2="302.0" y2="360" stroke="#dadce0"/>
+<rect x="71.0" y="143.89830508474577" width="50.0" height="216.10169491525423" rx="4" fill="#9aa0a6"/>
+<text x="96.0" y="136.89830508474577" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">83</text>
+<text x="96.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#9aa0a6">B</text>
+<rect x="127.0" y="301.18095354225096" width="50.0" height="58.81904645774905" rx="4" fill="#5f6368"/>
+<text x="152.0" y="294.18095354225096" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">23</text>
+<text x="152.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#5f6368">C</text>
+<rect x="183.0" y="323.9830508474576" width="50.0" height="36.016949152542374" rx="4" fill="#1a73e8"/>
+<text x="208.0" y="316.9830508474576" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">14</text>
+<text x="208.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#1a73e8">D</text>
+<rect x="239.0" y="311.28642848433117" width="50.0" height="48.71357151566882" rx="4" fill="#d93025"/>
+<text x="264.0" y="304.28642848433117" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">19</text>
+<text x="264.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#d93025">E</text>
+<text x="460.0" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="#202124">Cost (RMB, lower better)</text>
+<line x1="338.0" y1="360" x2="582.0" y2="360" stroke="#dadce0"/>
+<rect x="351.0" y="143.89830508474574" width="50.0" height="216.10169491525426" rx="4" fill="#9aa0a6"/>
+<text x="376.0" y="136.89830508474574" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.122</text>
+<text x="376.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#9aa0a6">B</text>
+<rect x="407.0" y="181.09613781605998" width="50.0" height="178.90386218394002" rx="4" fill="#5f6368"/>
+<text x="432.0" y="174.09613781605998" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.101</text>
+<text x="432.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#5f6368">C</text>
+<rect x="463.0" y="298.00361211447625" width="50.0" height="61.996387885523774" rx="4" fill="#1a73e8"/>
+<text x="488.0" y="291.00361211447625" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.035</text>
+<text x="488.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#1a73e8">D</text>
+<rect x="519.0" y="182.8674631842178" width="50.0" height="177.1325368157822" rx="4" fill="#d93025"/>
+<text x="544.0" y="175.8674631842178" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.100</text>
+<text x="544.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#d93025">E</text>
+<text x="740.0" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="#202124">Category accuracy</text>
+<line x1="618.0" y1="360" x2="862.0" y2="360" stroke="#dadce0"/>
+<rect x="631.0" y="143.89830508474574" width="50.0" height="216.10169491525426" rx="4" fill="#9aa0a6"/>
+<text x="656.0" y="136.89830508474574" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">1.00</text>
+<text x="656.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#9aa0a6">B</text>
+<rect x="687.0" y="154.0550847457627" width="50.0" height="205.9449152542373" rx="4" fill="#5f6368"/>
+<text x="712.0" y="147.0550847457627" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.95</text>
+<text x="712.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#5f6368">C</text>
+<rect x="743.0" y="143.89830508474574" width="50.0" height="216.10169491525426" rx="4" fill="#1a73e8"/>
+<text x="768.0" y="136.89830508474574" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">1.00</text>
+<text x="768.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#1a73e8">D</text>
+<rect x="799.0" y="143.89830508474574" width="50.0" height="216.10169491525426" rx="4" fill="#d93025"/>
+<text x="824.0" y="136.89830508474574" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">1.00</text>
+<text x="824.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#d93025">E</text>
+</svg>

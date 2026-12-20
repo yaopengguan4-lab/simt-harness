@@ -1,5 +1,9 @@
 # Real-API pilot results (DeepSeek)
 
+![Pilot chart](pilot_chart.svg)
+
+![Design flow](design_flow.svg)
+
 Date: 2026-12-21 (Asia/Shanghai, off-peak). Model: `deepseek-flash`.
 64 templated CI-failure cases (2 warps of 32), one repeat, concurrency 16.
 Budget cap RMB 10; conservative peak-price accounting total: **RMB 0.36**.

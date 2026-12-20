@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="38" font-size="21" font-weight="700" fill="#202124">Experiment 3: hybrid increment over packed is falsified</text>
+<text x="40" y="62" font-size="13" fill="#5f6368">320 cases x 3 repeats, strict success = category + file + symbol. C strong, D packed+evidence, F hybrid</text>
+<text x="200.0" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="#202124">Strict success rate</text>
+<line x1="58.0" y1="360" x2="342.0" y2="360" stroke="#dadce0"/>
+<rect x="71.0" y="143.89830508474574" width="82.0" height="216.10169491525426" rx="4" fill="#5f6368"/>
+<text x="112.0" y="136.89830508474574" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.360</text>
+<text x="112.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#5f6368">C</text>
+<rect x="159.0" y="165.50847457627117" width="82.0" height="194.49152542372883" rx="4" fill="#1a73e8"/>
+<text x="200.0" y="158.50847457627117" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.324</text>
+<text x="200.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#1a73e8">D</text>
+<rect x="247.0" y="158.30508474576268" width="82.0" height="201.69491525423732" rx="4" fill="#188038"/>
+<text x="288.0" y="151.30508474576268" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.336</text>
+<text x="288.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#188038">F</text>
+<text x="520.0" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="#202124">Strict cost/success (RMB, lower better)</text>
+<line x1="378.0" y1="360" x2="662.0" y2="360" stroke="#dadce0"/>
+<rect x="391.0" y="143.89830508474572" width="82.0" height="216.10169491525428" rx="4" fill="#5f6368"/>
+<text x="432.0" y="136.89830508474572" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.00443</text>
+<text x="432.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#5f6368">C</text>
+<rect x="479.0" y="236.583004935532" width="82.0" height="123.41699506446801" rx="4" fill="#1a73e8"/>
+<text x="520.0" y="229.583004935532" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.00253</text>
+<text x="520.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#1a73e8">D</text>
+<rect x="567.0" y="221.94857864330257" width="82.0" height="138.05142135669743" rx="4" fill="#188038"/>
+<text x="608.0" y="214.94857864330257" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">0.00283</text>
+<text x="608.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#188038">F</text>
+<text x="840.0" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="#202124">Makespan (s, lower better)</text>
+<line x1="698.0" y1="360" x2="982.0" y2="360" stroke="#dadce0"/>
+<rect x="711.0" y="172.1027542372881" width="82.0" height="187.8972457627119" rx="4" fill="#5f6368"/>
+<text x="752.0" y="165.1027542372881" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">95</text>
+<text x="752.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#5f6368">C</text>
+<rect x="799.0" y="156.21292372881354" width="82.0" height="203.78707627118646" rx="4" fill="#1a73e8"/>
+<text x="840.0" y="149.21292372881354" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">103</text>
+<text x="840.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#1a73e8">D</text>
+<rect x="887.0" y="143.89830508474574" width="82.0" height="216.10169491525426" rx="4" fill="#188038"/>
+<text x="928.0" y="136.89830508474574" font-size="12" font-weight="600" text-anchor="middle" fill="#202124">109</text>
+<text x="928.0" y="382" font-size="14" font-weight="700" text-anchor="middle" fill="#188038">F</text>
+</svg>

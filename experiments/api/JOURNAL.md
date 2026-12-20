@@ -92,3 +92,22 @@ accuracy, but slower. Full table: [`v2_results.md`](v2_results.md).
 Updated claim boundary: packed classification plus a masked/coalesced
 evidence stage is supported on this workload shape; pure per-lane SIMT
 cost/latency superiority on hosted APIs is not.
+
+## 2026-12-21 — experiment 3 (confirmatory-lite)
+
+Pre-registered in `docs/experiment-3-preregistration.md` before data
+collection; dataset `v3_dataset.json` SHA-256
+`5a105adc2e9d0ee381bc7ece2a1e05ac2ac7b9cd2b561b806ad23a4e263e2021`.
+Disclosed deviation: no real historical-failure layer; actual data is
+192 executable code-mutation scenarios + 64 adversarial + 64 negative
+control, evidence-needed share 60%.
+
+320 cases, C/D/F, 3 repeats, randomized order, strict success
+(category+file+symbol). Main cost RMB 3.62, wall 1050s; dev RMB 0.18.
+
+Result: F strict rate 0.336 vs D 0.324 (+1.25pp, CI [-0.10,+3.02]pp)
+but strict cost/success ratio F/D 1.12 (CI [1.07,1.17]) and F slower.
+Pre-registered verdict: falsification of the hybrid cost increment over
+packed+evidence. F vs C strict cost/success ratio 0.64 (CI [0.58,0.72]).
+Mask ablation confirms mask saves cost; coalescing shows no monetary
+value with unpriced tools. Full report: `v3_results.md`.

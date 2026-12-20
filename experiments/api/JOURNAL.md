@@ -1,0 +1,94 @@
+# Real-API experiment journal
+
+This file records the whole process, including negative results and design
+changes, so the repository shows how conclusions were reached rather than
+only the final numbers.
+
+## 2026-12-20 — simulator experiments judged insufficient
+
+Four deterministic simulator experiments (divergence, coalescing,
+shared-prefix accounting, warp scheduling) were added first. Review verdict:
+the data prove the cost model is self-consistent and identify benefit
+ranges, but they do not prove real-model speed, cost, or quality effects.
+Shared-prefix savings are assumption-sensitive and largely captured by
+ordinary prompt caching; coalescing depends on unknown real duplication
+rates; scheduling gains are also available to ordinary concurrency.
+
+Decision: run a real-API experiment, but write the full plan first and
+review it from four angles (experiment design/statistics, API systems,
+workload design, red team). The plan is in
+[`docs/api-experiment-plan.md`](../../docs/api-experiment-plan.md).
+
+Key plan commitments:
+
+- Primary comparison is SIMT-full vs a strong baseline (concurrent +
+  prompt-cache-aware + tool dedup), never vs serial agents.
+- Packed batching is a separate arm; its gains are not SIMT gains.
+- Success bar fixed in advance: quality drop at most 2 percentage points,
+  and cost per success down at least 15% or p95 latency down at least 20%.
+- Falsification conditions fixed in advance, including "benefit only from
+  packed batching" and "ablation does not remove the gain".
+- Tier 0 mock before any paid call; hard budget cap in code.
+
+## 2026-12-21 — DeepSeek pilot
+
+Provider: DeepSeek `deepseek-flash`, budget cap RMB 10, conservative
+peak-price accounting, concurrency 16. 64 templated CI-failure cases,
+arms B/C/D/E, one repeat. Total accounted cost RMB 0.36.
+Full table and traces: [`pilot_results.md`](pilot_results.md),
+[`pilot_results.json`](pilot_results.json), runner
+[`run_pilot.py`](run_pilot.py).
+
+Findings:
+
+- SIMT-full vs strong baseline: cost tied (-0.7%), cost/success -4.8%,
+  makespan -17%, quality higher in this single run. Below the success bar.
+- Packed batching dominated: roughly one third of the cost, fastest,
+  no quality loss. It also skipped the evidence stage.
+- SIMT mechanics triggered: 56 logical tool calls coalesced to 15
+  physical; 8/64 lanes masked. Local tools are near-free, so coalescing
+  saved little money.
+- Pilot flaws: templated easy cases (accuracy saturated), one repeat,
+  arm order not randomized (first arm ate cold-cache effects).
+
+## 2026-12-21 — v2 improvements
+
+Red-team review of the pilot produced these changes, implemented in
+[`run_v2.py`](run_v2.py):
+
+1. Harder cases: half include distractor log context and longer histories.
+2. Physical tool calls carry a fixed 0.25s latency in every arm, so
+   dedup/coalescing has a fair makespan effect instead of being free.
+   This is a declared scenario parameter, not a claim about all tools.
+3. Arm order randomized per repeat; 3 repeats; aggregate means reported.
+4. Packed arm D now gets a packed evidence stage (D+evidence), so it no
+   longer wins by skipping evidence.
+5. New hybrid arm F: packed classify -> mask/coalesce evidence ->
+   per-lane revise. Hypothesis: packed eats uniform-prefix cost, SIMT
+   semantics handle divergence and duplicate evidence requests.
+   Attribution rule: F must beat max(C, D+evidence), not only C.
+6. SIMT arm E adds a cache primer and stage-2 lane compaction grouped
+   by tool path.
+
+Remaining known limitations for a confirmatory run: cases are still
+template-derived rather than real repository failures; success is still
+category-only; no confidence intervals yet; tool latency is a single
+declared scenario. These are recorded here instead of being hidden.
+
+## 2026-12-21 — v2 results
+
+96 harder cases, 3 repeats, randomized arm order, total accounted cost
+RMB 1.30. Pure SIMT (E) still did not beat the strong baseline (C):
+cost RMB 0.157 vs 0.152, makespan 38.7s vs 35.5s, category accuracy
+1.000 both, culprit-file accuracy 0.764 vs 0.740.
+
+Hybrid F (packed classify -> SIMT evidence -> per-lane revise) was the
+best compromise: cost RMB 0.061 (-60% vs C), makespan 22.3s (-37%),
+culprit-file accuracy 1.000, category accuracy 0.920 (-8 points vs C,
+fails the 2-point quality gate on that metric). Against packed+evidence
+D, F was marginally cheaper per success and slightly better on category
+accuracy, but slower. Full table: [`v2_results.md`](v2_results.md).
+
+Updated claim boundary: packed classification plus a masked/coalesced
+evidence stage is supported on this workload shape; pure per-lane SIMT
+cost/latency superiority on hosted APIs is not.

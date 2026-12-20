@@ -96,6 +96,10 @@ Headline so far: pure per-lane SIMT does **not** beat a strong concurrent
 baseline on hosted APIs; packed classification is structurally cheaper on
 short same-schema items; a hybrid (packed classify -> masked/coalesced
 evidence -> per-lane revise) is the best cost/quality compromise found.
+![V2 chart](experiments/api/v2_chart.svg)
+
+![Hybrid architecture](experiments/api/hybrid_architecture.svg)
+
 See [`experiments/api/v2_results.md`](experiments/api/v2_results.md) and
 [`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md).
 

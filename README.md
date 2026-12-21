@@ -13,10 +13,12 @@ lockstep.
 
 *Figure: warp execution semantics. Illustrative, 8 of 32 lanes shown; not measured data.*
 
-> Status: concept prototype plus three real-API falsification experiments
-> (DeepSeek `deepseek-flash`). No production harness yet.
+> Status: concept prototype plus six real-API experiments
+> (DeepSeek `deepseek-flash`), confirmatory rounds preregistered.
+> No production harness yet. Current blocker: forming warps of truly
+> related tasks without knowing the answers in advance.
 
-## What we found (current conclusions, experiment-3 metric)
+## What we found (current conclusions, experiments 3-6)
 
 - **Packed classification is the dominant cost lever** on short same-schema
   triage items. Supported in pilot, v2, and experiment 3.
@@ -27,8 +29,34 @@ lockstep.
   F/D strict cost/success ratio **1.12, 95% CI [1.07, 1.17]** against a
   preregistered success gate of 0.90.
 - **Mask saves revise requests** (ablation signal); **coalescing has no
-  monetary value when tools are free** and remains untested with priced or
-  rate-limited tools.
+  monetary value when tools are free**.
+- **Selective escalation lowers strict cost/success, but the probe
+  degenerates to never-revise** (experiment 4): G/D ratio **0.760**
+  passed its preregistered gate, yet the honest mechanism is that the
+  packed evidence/revise stage costs more per strict success than it
+  returns. Not attributed to SIMT.
+- **Shuffle/reduce raises strict rate at equal cost on related-lane
+  batches - scoped** (experiment 5A, n=480 hard-enriched holdout,
+  2 repeats): S **0.628** vs identical no-shuffle **0.274**
+  (**+35.4pp, 95% CI [+25.1, +45.3]pp**, cost ratio 1.003); placebo
+  0.321 and equal-cost self-consistency 0.179 support attribution.
+  Caveat: warps were clustered by truth file (purity 0.348);
+  negative-control gain only +5.6pp.
+- **Rate-limited warp scheduling superiority not established**
+  (experiment 5B): S/D strict-throughput ratio **1.186**, below the
+  preregistered 1.20 gate; quality gate also failed.
+- **Input-feature clustering does not preserve the shuffle gain -
+  sealed** (experiment 6, n=480 de-leaked holdout, 2 repeats):
+  S-in **0.552** vs NS-in **0.557**, delta **-0.52pp,
+  95% CI [-3.33, +2.08]pp**, cost ratio 1.15. Cluster purity 0.315
+  came from shared candidate-template tokens, not root-cause
+  relatedness. The shuffle claim narrows to known-related batches
+  (e.g. failures from one build, alerts from one incident); no
+  clustering-algorithm re-runs.
+
+![Experiment 5: shuffle strict rate 0.628 vs no-shuffle 0.274 on related-lane batches; rate-limit throughput ratio 1.186 below gate.](experiments/api/v5_chart.svg)
+
+![Experiment 6: input-clustering shuffle gain sealed, delta -0.52pp.](experiments/api/v6_chart.svg)
 
 ![Experiment 3 effect sizes: F/D cost per strict success 1.12 [1.07, 1.17], hybrid increment falsified; F/C 0.64 [0.58, 0.72].](experiments/api/v3_effects.svg)
 
@@ -45,7 +73,10 @@ accounting in RMB. D/C ratio has no reported CI.*
 | Hybrid per-lane revise adds cost value over packed+evidence | Falsified (exp 3) |
 | Mask / selective escalation saves revise requests | Supported (mechanism signal) |
 | Coalescing has monetary value with free tools | Not supported |
-| Coalescing value with priced/rate-limited tools | Untested |
+| Selective escalation reduces strict cost/success | Supported (exp 4), mechanism = revise stage not worth its cost; not SIMT-attributed |
+| Shuffle/reduce raises strict rate at equal cost on related-lane batches | Supported, scoped (exp 5A); oracle-clustered warps |
+| Shuffle gain survives input-feature clustering without oracle | Sealed / not established (exp 6) |
+| Warp scheduling wins under rate limits | Not established (exp 5B, 1.186 < 1.20 gate) |
 | SIMT semantics add value under local-inference physical batching | Untested |
 
 ## How the claim narrowed
@@ -63,6 +94,13 @@ curve.*
 - **Experiment 3** (320 cases, 3 repeats, preregistered, strict success):
   hybrid cost increment over packed+evidence falsified; packed remains the
   cost lever; mask is a real lever; coalescing needs priced tools.
+- **Experiment 4**: selective escalation passed its cost gate by
+  degenerating to never-revise; hosted-API cost line closed without
+  SIMT attribution.
+- **Experiment 5**: shuffle/reduce quality success scoped to
+  related-lane, oracle-clustered warps; rate-limit scheduling failure.
+- **Experiment 6**: de-oracle input clustering sealed the general
+  shuffle claim. Blocker: grouping truly related tasks in advance.
 
 Full process, including negative results and design changes:
 [`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md).
@@ -122,6 +160,9 @@ See [`experiments/results.md`](experiments/results.md) and
 - Experiment 3: [`experiments/api/v3_results.md`](experiments/api/v3_results.md)
   (n=320, 3 repeats, strict success; preregistration in
   [`docs/experiment-3-preregistration.md`](docs/experiment-3-preregistration.md))
+- Experiment 4: [`experiments/api/v4_results.md`](experiments/api/v4_results.md)
+- Experiment 5: [`experiments/api/v5_results.md`](experiments/api/v5_results.md)
+- Experiment 6: [`experiments/api/v6_results.md`](experiments/api/v6_results.md)
 - Plan and journal: [`docs/api-experiment-plan.md`](docs/api-experiment-plan.md),
   [`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md)
 - Raw traces and datasets are alongside each report in
@@ -151,8 +192,7 @@ figures above.
 
 - [`docs/spec.md`](docs/spec.md) — execution model and instruction semantics
 - [`docs/benchmark.md`](docs/benchmark.md) — how to falsify the concept
-- [`docs/experiment-4-design.md`](docs/experiment-4-design.md) — next-round
-  design and multi-agent review (not yet run)
+- [`docs/`](docs/) — designs and preregistrations for experiments 3-6
 - [`experiments/`](experiments/) — validation experiments, data, and charts
 - [`simt_harness/`](simt_harness/) — deterministic simulator
 - [`examples/review_kernel.py`](examples/review_kernel.py) — end-to-end example
@@ -166,17 +206,16 @@ where each agent instance is an isolated, schedulable unit. This project asks
 a narrower systems question: what happens if the harness adopts SIMT execution
 semantics — shared program counter, active masks, divergence stacks,
 reconvergence points, and coalescing — instead of independent agent loops?
-Three hosted-API experiments now answer part of that: the semantics make
+Six hosted-API experiments now answer part of that: the semantics make
 divergence, duplication, and scheduling measurable, but hosted-API cost
 value comes mainly from packed batching and masking, not lockstep execution.
 
 ## Roadmap
 
-1. Step-0 probe: confidence discrimination for selective escalation
-   (experiment-4 design; last hosted-API round if it runs).
-2. Trace/analyzer tooling for masks, divergence, coalescing, occupancy.
-3. Local-inference physical batching (shared KV, continuous batching) —
-   the untested physical claim.
+1. Solve warp formation for truly related tasks (known-related batches
+   or stage-1 prediction routing, beating copyable controls).
+2. Real-workload validation: relatedness distribution in real queues.
+3. Trace/analyzer tooling for masks, divergence, coalescing, occupancy.
 4. No default production-runtime build; each step has a decision gate.
 
 ## License

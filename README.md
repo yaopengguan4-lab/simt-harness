@@ -13,12 +13,13 @@ lockstep.
 
 *Figure: warp execution semantics. Illustrative, 8 of 32 lanes shown; not measured data.*
 
-> Status: concept prototype plus six real-API experiments
+> Status: concept prototype plus nine real-API experiments
 > (DeepSeek `deepseek-flash`), confirmatory rounds preregistered.
-> No production harness yet. Current blocker: forming warps of truly
-> related tasks without knowing the answers in advance.
+> No production harness yet. General hosted-API SIMT superiority is
+> not established; surviving routes are known-related batches and
+> kernel-compilation amortization at large batch size / with reuse.
 
-## What we found (current conclusions, experiments 3-6)
+## What we found (current conclusions, experiments 3-9)
 
 - **Packed classification is the dominant cost lever** on short same-schema
   triage items. Supported in pilot, v2, and experiment 3.
@@ -58,6 +59,32 @@ lockstep.
 
 ![Experiment 6: input-clustering shuffle gain sealed, delta -0.52pp.](experiments/api/v6_chart.svg)
 
+- **Prediction-based regrouping / warp discipline sealed at the probe**
+  (experiment 7): stage-1 prediction-regroup same-truth pair rate
+  **0.1099**, below the frozen gate **> 0.175** (oracle anchor 0.268,
+  permutation baseline 0.0213). Main arms were not run, per
+  preregistration; regrouping/discipline routes are closed.
+- **Chunked isolation does not beat packed-32 quality** (experiment 8
+  probe, uniform-heavy citation task, 256 claims): packed32 and
+  chunked8 strict both **0.8047**, gap **0.0pp**, missing/crosstalk 0;
+  packed was also cheapest (RMB 0.0554) and fastest (3.21s).
+  No packed quality collapse; that route is dead.
+- **Kernel compilation amortization is real but weak at single-batch
+  scale** (experiment 9, test n=960): model-written judge program +
+  3.2% packed fallback reached strict **0.8375** vs packed32
+  **0.8438**; strict cost/success ratio K/D fell with batch size
+  (7.95 at N=64, 1.89 at 256, **0.97 at 512**, 0.54 at 960),
+  crossover **N ~ 491**. Ratio@512 sits in the preregistered weak
+  band (success gate was <= 0.5): compile cost (4 rounds) pushes
+  crossover to ~500 items. Scoped to repetitive rule-based batch
+  judgment with labeled dev examples; single synthetic document.
+
+![Experiment 7 probe: pair rate 0.1099 below 0.175 gate, sealed.](experiments/api/v7_chart.svg)
+
+![Experiment 8 probe: packed32 and chunked8 strict both 0.8047, dead.](experiments/api/v8_probe_chart.svg)
+
+![Experiment 9: kernel/packed cost-per-success ratio vs N, crossover ~491, weak.](experiments/api/v9_chart.svg)
+
 ![Experiment 3 effect sizes: F/D cost per strict success 1.12 [1.07, 1.17], hybrid increment falsified; F/C 0.64 [0.58, 0.72].](experiments/api/v3_effects.svg)
 
 *Figure: experiment-3 preregistered effect sizes. n=320, 3 repeats, strict
@@ -77,16 +104,18 @@ accounting in RMB. D/C ratio has no reported CI.*
 | Shuffle/reduce raises strict rate at equal cost on related-lane batches | Supported, scoped (exp 5A); oracle-clustered warps |
 | Shuffle gain survives input-feature clustering without oracle | Sealed / not established (exp 6) |
 | Warp scheduling wins under rate limits | Not established (exp 5B, 1.186 < 1.20 gate) |
+| Warp discipline / prediction regrouping beats free debate | Sealed at probe (exp 7); main arms not run |
+| Chunked isolation beats packed-32 quality on uniform-heavy tasks | Dead (exp 8 probe, gap 0.0pp) |
+| Kernel compilation beats packed on strict cost/success at N=512 | Weak / not established (exp 9, ratio 0.97; crossover ~491, 0.54 at N=960) |
 | SIMT semantics add value under local-inference physical batching | Untested |
 
 ## How the claim narrowed
 
-![Claim evolution from simulator to pilot to v2 to experiment 3, with falsified, supported, and untested claims.](experiments/api/claim_evolution.svg)
+![Claim evolution across nine experiments, with falsified, supported, sealed, and weak claims.](experiments/api/claim_evolution_v2.svg)
 
-*Figure: claim evolution. Pilot n=64, 1 repeat; v2 n=96, 3 repeats,
-category/file scored separately; experiment 3 n=320, 3 repeats, strict
-success. Datasets and metrics differ across rounds; do not read as a progress
-curve.*
+*Figure: claim evolution through experiment 9. Datasets and metrics differ
+across rounds; do not read as a progress curve. The original
+`claim_evolution.svg` (through experiment 3) is superseded.*
 
 - **Pilot** (64 cases): packed dominated; pure SIMT tied the strong baseline.
 - **V2** (96 cases, 3 repeats): hybrid F looked like the best compromise, but
@@ -101,6 +130,15 @@ curve.*
   related-lane, oracle-clustered warps; rate-limit scheduling failure.
 - **Experiment 6**: de-oracle input clustering sealed the general
   shuffle claim. Blocker: grouping truly related tasks in advance.
+- **Experiment 7**: prediction-regrouping probe failed its frozen gate
+  (0.1099 < 0.175); warp-discipline main arms not run, route sealed.
+- **Experiment 8 probe**: packed-32 quality does not collapse on a
+  uniform-heavy citation task (gap 0.0pp); chunked isolation dead.
+  Diagnosis: packed batching is the instruction broadcast and prompt
+  cache is the shared memory of hosted APIs.
+- **Experiment 9**: kernel compilation (model writes one judge program,
+  code executes all lanes) shows a real amortization curve vs packed,
+  crossover N ~ 491, but ratio@512 = 0.97 is preregistered WEAK.
 
 Full process, including negative results and design changes:
 [`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md).
@@ -163,6 +201,12 @@ See [`experiments/results.md`](experiments/results.md) and
 - Experiment 4: [`experiments/api/v4_results.md`](experiments/api/v4_results.md)
 - Experiment 5: [`experiments/api/v5_results.md`](experiments/api/v5_results.md)
 - Experiment 6: [`experiments/api/v6_results.md`](experiments/api/v6_results.md)
+- Experiment 7: [`experiments/api/v7_results.md`](experiments/api/v7_results.md)
+  (probe sealed; design/preregistration in `docs/experiment-7-*.md`)
+- Experiment 8 probe: [`experiments/api/v8_probe_results.md`](experiments/api/v8_probe_results.md)
+  (design in [`docs/experiment-8-design.md`](docs/experiment-8-design.md))
+- Experiment 9: [`experiments/api/v9_results.md`](experiments/api/v9_results.md)
+  (preregistration in [`docs/experiment-9-preregistration.md`](docs/experiment-9-preregistration.md))
 - Plan and journal: [`docs/api-experiment-plan.md`](docs/api-experiment-plan.md),
   [`experiments/api/JOURNAL.md`](experiments/api/JOURNAL.md)
 - Raw traces and datasets are alongside each report in
@@ -192,7 +236,7 @@ figures above.
 
 - [`docs/spec.md`](docs/spec.md) — execution model and instruction semantics
 - [`docs/benchmark.md`](docs/benchmark.md) — how to falsify the concept
-- [`docs/`](docs/) — designs and preregistrations for experiments 3-6
+- [`docs/`](docs/) — designs and preregistrations for experiments 3-9
 - [`experiments/`](experiments/) — validation experiments, data, and charts
 - [`simt_harness/`](simt_harness/) — deterministic simulator
 - [`examples/review_kernel.py`](examples/review_kernel.py) — end-to-end example
@@ -206,17 +250,20 @@ where each agent instance is an isolated, schedulable unit. This project asks
 a narrower systems question: what happens if the harness adopts SIMT execution
 semantics — shared program counter, active masks, divergence stacks,
 reconvergence points, and coalescing — instead of independent agent loops?
-Six hosted-API experiments now answer part of that: the semantics make
+Nine hosted-API experiments now answer part of that: the semantics make
 divergence, duplication, and scheduling measurable, but hosted-API cost
 value comes mainly from packed batching and masking, not lockstep execution.
 
 ## Roadmap
 
-1. Solve warp formation for truly related tasks (known-related batches
-   or stage-1 prediction routing, beating copyable controls).
-2. Real-workload validation: relatedness distribution in real queues.
-3. Trace/analyzer tooling for masks, divergence, coalescing, occupancy.
-4. No default production-runtime build; each step has a decision gate.
+1. Known-related batches (same-build CI failures, same-incident alerts):
+   the one scoped shuffle win; validate on real queues.
+2. Kernel reuse: compile once, run many batches — amortization over
+   time, not single-batch size; cheaper compile (fewer debug rounds).
+3. Real-workload validation: relatedness and repetition distributions
+   in real queues before any product claim.
+4. Trace/analyzer tooling for masks, divergence, coalescing, occupancy.
+5. No default production-runtime build; each step has a decision gate.
 
 ## License
 

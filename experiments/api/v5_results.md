@@ -1,5 +1,7 @@
 # Experiment 5 results: shuffle quality (A) + rate-limited scheduling (B)
 
+
+![Experiment 5: shuffle strict 0.628 vs no-shuffle 0.274 scoped success; rate-limit ratio 1.186 below gate.](v5_chart.svg)
 Preregistration: `docs/experiment-5-preregistration.md`. Fresh 480-case
 hard-enriched holdout (adversarial 160 / mutation 240 / negative control 80,
 evidence-needed 75%), SHA-256

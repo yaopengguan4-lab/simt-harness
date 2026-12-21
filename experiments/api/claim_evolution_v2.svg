@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" font-family="system-ui,sans-serif">
+<rect width="960" height="530" fill="#ffffff"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#263238" text-anchor="start">Claim evolution: nine experiments</text>
+<text x="40" y="72" font-size="13" font-weight="400" fill="#607d8b" text-anchor="start">Each round preregistered from experiment 3 on; datasets/metrics differ across rounds — not a progress curve.</text>
+<rect x="40" y="100" width="14" height="22" rx="4" fill="#FFCA28"/>
+<text x="66" y="116" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Simulator</text>
+<text x="190" y="116" font-size="13" font-weight="400" fill="#263238" text-anchor="start">cost model self-consistent</text>
+<text x="920" y="116" font-size="13" font-weight="700" fill="#8d6e00" text-anchor="end">model only</text>
+<rect x="40" y="136" width="14" height="22" rx="4" fill="#FF5252"/>
+<text x="66" y="152" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Pilot / v2</text>
+<text x="190" y="152" font-size="13" font-weight="400" fill="#263238" text-anchor="start">pure per-lane SIMT vs strong baseline</text>
+<text x="920" y="152" font-size="13" font-weight="700" fill="#FF5252" text-anchor="end">falsified</text>
+<rect x="40" y="172" width="14" height="22" rx="4" fill="#FF5252"/>
+<text x="66" y="188" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 3</text>
+<text x="190" y="188" font-size="13" font-weight="400" fill="#263238" text-anchor="start">hybrid increment over packed+evidence (1.12)</text>
+<text x="920" y="188" font-size="13" font-weight="700" fill="#FF5252" text-anchor="end">falsified</text>
+<rect x="40" y="208" width="14" height="22" rx="4" fill="#FFCA28"/>
+<text x="66" y="224" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 4</text>
+<text x="190" y="224" font-size="13" font-weight="400" fill="#263238" text-anchor="start">selective escalation (0.760, degenerates)</text>
+<text x="920" y="224" font-size="13" font-weight="700" fill="#8d6e00" text-anchor="end">supported, not SIMT</text>
+<rect x="40" y="244" width="14" height="22" rx="4" fill="#00C853"/>
+<text x="66" y="260" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 5A</text>
+<text x="190" y="260" font-size="13" font-weight="400" fill="#263238" text-anchor="start">shuffle on related-lane batches (+35.4pp)</text>
+<text x="920" y="260" font-size="13" font-weight="700" fill="#00C853" text-anchor="end">supported, scoped</text>
+<rect x="40" y="280" width="14" height="22" rx="4" fill="#FF5252"/>
+<text x="66" y="296" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 5B</text>
+<text x="190" y="296" font-size="13" font-weight="400" fill="#263238" text-anchor="start">rate-limit warp scheduling (1.186 &lt; 1.20)</text>
+<text x="920" y="296" font-size="13" font-weight="700" fill="#FF5252" text-anchor="end">not established</text>
+<rect x="40" y="316" width="14" height="22" rx="4" fill="#FF5252"/>
+<text x="66" y="332" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 6</text>
+<text x="190" y="332" font-size="13" font-weight="400" fill="#263238" text-anchor="start">shuffle via input clustering (-0.52pp)</text>
+<text x="920" y="332" font-size="13" font-weight="700" fill="#FF5252" text-anchor="end">sealed</text>
+<rect x="40" y="352" width="14" height="22" rx="4" fill="#FF5252"/>
+<text x="66" y="368" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 7</text>
+<text x="190" y="368" font-size="13" font-weight="400" fill="#263238" text-anchor="start">warp discipline / regrouping probe (0.110 &lt; 0.175)</text>
+<text x="920" y="368" font-size="13" font-weight="700" fill="#FF5252" text-anchor="end">sealed, main arms not run</text>
+<rect x="40" y="388" width="14" height="22" rx="4" fill="#FF5252"/>
+<text x="66" y="404" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 8 probe</text>
+<text x="190" y="404" font-size="13" font-weight="400" fill="#263238" text-anchor="start">chunked isolation vs packed-32 (gap 0.0pp)</text>
+<text x="920" y="404" font-size="13" font-weight="700" fill="#FF5252" text-anchor="end">dead</text>
+<rect x="40" y="424" width="14" height="22" rx="4" fill="#FFCA28"/>
+<text x="66" y="440" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Exp 9</text>
+<text x="190" y="440" font-size="13" font-weight="400" fill="#263238" text-anchor="start">kernel compilation amortization (ratio@512 0.97)</text>
+<text x="920" y="440" font-size="13" font-weight="700" fill="#8d6e00" text-anchor="end">weak; crossover ~491</text>
+<text x="40" y="476" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Surviving parts: packed classification, mask/selective escalation, shuffle on known-related batches,</text>
+<text x="40" y="500" font-size="13" font-weight="400" fill="#263238" text-anchor="start">kernel-compilation amortization at large N / with reuse. General hosted-API SIMT superiority: not established.</text>
+</svg>

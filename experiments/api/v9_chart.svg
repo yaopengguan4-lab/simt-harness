@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="system-ui,sans-serif">
+<rect width="960" height="500" fill="#ffffff"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#263238" text-anchor="start">Experiment 9: kernel compilation amortization — WEAK</text>
+<text x="40" y="72" font-size="13" font-weight="400" fill="#607d8b" text-anchor="start">Strict cost/success ratio K/D vs batch size N (log scale). K strict 0.8375 vs D 0.8438 at N=960; fallback 3.2%.</text>
+<line x1="120" y1="343" x2="880" y2="343" stroke="#cfd8dc" stroke-width="1"/>
+<text x="110" y="346.6691395183483" font-size="12" font-weight="400" fill="#607d8b" text-anchor="end">0.5</text>
+<line x1="120" y1="289" x2="880" y2="289" stroke="#FF5252" stroke-width="2"/>
+<text x="110" y="292.83456975917414" font-size="12" font-weight="400" fill="#607d8b" text-anchor="end">1</text>
+<line x1="120" y1="235" x2="880" y2="235" stroke="#cfd8dc" stroke-width="1"/>
+<text x="110" y="239.0" font-size="12" font-weight="400" fill="#607d8b" text-anchor="end">2</text>
+<line x1="120" y1="181" x2="880" y2="181" stroke="#cfd8dc" stroke-width="1"/>
+<text x="110" y="185.16543024082586" font-size="12" font-weight="400" fill="#607d8b" text-anchor="end">4</text>
+<line x1="120" y1="127" x2="880" y2="127" stroke="#cfd8dc" stroke-width="1"/>
+<text x="110" y="131.33086048165168" font-size="12" font-weight="400" fill="#607d8b" text-anchor="end">8</text>
+<text x="880" y="280.83456975917414" font-size="12" font-weight="400" fill="#c62828" text-anchor="end">ratio = 1 (break-even)</text>
+<line x1="693" y1="110" x2="693" y2="360" stroke="#FFCA28" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="698.6112110793459" y="128" font-size="13" font-weight="700" fill="#263238" text-anchor="start">crossover N ~ 491</text>
+<polyline points="265,128 556,239 701,291 833,337" fill="none" stroke="#00C853" stroke-width="3"/>
+<circle cx="265" cy="128" r="6" fill="#00C853"/>
+<text x="265.34831765756337" y="113.8568891835904" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">7.95</text>
+<text x="265.34831765756337" y="382" font-size="12" font-weight="400" fill="#607d8b" text-anchor="middle">N=64</text>
+<circle cx="556" cy="239" r="6" fill="#00C853"/>
+<text x="556.0449529726902" y="225.34023866468675" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">1.89</text>
+<text x="556.0449529726902" y="382" font-size="12" font-weight="400" fill="#607d8b" text-anchor="middle">N=256</text>
+<circle cx="701" cy="291" r="6" fill="#00C853"/>
+<text x="701.3932706302536" y="277.0642429198279" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">0.97</text>
+<text x="701.3932706302536" y="382" font-size="12" font-weight="400" fill="#607d8b" text-anchor="middle">N=512</text>
+<circle cx="833" cy="337" r="6" fill="#00C853"/>
+<text x="833.2082930014172" y="323.1823761720001" font-size="13" font-weight="700" fill="#263238" text-anchor="middle">0.54</text>
+<text x="833.2082930014172" y="382" font-size="12" font-weight="400" fill="#607d8b" text-anchor="middle">N=960</text>
+<text x="40" y="420" font-size="14" font-weight="700" fill="#c62828" text-anchor="start">Ratio@512 = 0.97, inside the preregistered weak band (0.5-1.0); success gate was &lt;= 0.5. Curve is real:</text>
+<text x="40" y="446" font-size="13" font-weight="400" fill="#263238" text-anchor="start">kernel cost is near-flat in N, packed is linear — but 4 compile rounds push crossover to ~500 items.</text>
+<text x="40" y="472" font-size="13" font-weight="400" fill="#607d8b" text-anchor="start">Scoped: repetitive rule-based batch judgment with 64 labeled dev examples; single synthetic document.</text>
+</svg>

@@ -169,3 +169,18 @@ Per preregistration the full W/F/A3/R run was not executed.
 Conservative spend RMB 0.4249/7.5; balance 13.23 before/after.
 Verdict: premise dead, sealed; only known-related batches remain.
 Details v7_results.md.
+
+## Experiment 8 probe + Experiment 9 kernel compilation (WEAK)
+Exp8 probe: packed32 vs chunked8 strict both 0.8047, gap 0.0pp,
+missing/crosstalk 0; no packed quality collapse, chunked isolation
+dead on uniform-heavy citation. Exp9: kernel compilation (model
+writes judge() from doc+64 labeled dev, <=3 debug rounds, sandbox
+exec, None->packed fallback) vs packed32 on test960. K strict 0.8375
+vs D 0.8438 (quality gate pass), fallback 3.2%, compile RMB0.0721.
+Cost/success ratio K/D: N=64 7.95, 256 1.89, 512 0.97, 960 0.54;
+crossover N~491. Ratio@512 in 0.5-1.0 => preregistered WEAK, not
+success. Amortization curve real (flat vs linear) but compile cost
+(4 rounds, dev strict stuck ~0.80-0.83, monthly-cap pattern not
+fully learned) pushes crossover to ~500 items. First attempt lost
+to sandbox __import__ bug, disclosed in v9_results.md. Cumulative
+conservative spend under RMB2.0 hard stop. Details v9_results.md.

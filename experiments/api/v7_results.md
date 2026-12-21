@@ -1,5 +1,7 @@
 # Experiment 7: warp discipline vs free debate — PROBE FAIL, sealed
 
+
+![Experiment 7 probe: prediction-regroup pair rate 0.1099 below 0.175 gate, sealed.](v7_chart.svg)
 Preregistration: `docs/experiment-7-preregistration.md` (written before
 any experiment-7 API data). Design v2 approved by user, endgame clause
 accepted: if sealed, regrouping/discipline routes close, no principle

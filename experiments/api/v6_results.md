@@ -1,5 +1,7 @@
 # Experiment 6 results: de-oracle shuffle — preregistered SEALED
 
+
+![Experiment 6: input-clustering shuffle delta -0.52pp, sealed.](v6_chart.svg)
 Preregistration: `docs/experiment-6-preregistration.md`. New 480-case
 holdout (adversarial 160 / mutation 240 / negative control 80),
 SHA-256 `b47785b7c314356995e55590eedb9a1d6c4ddec209441b25c54198d9a8214755`.

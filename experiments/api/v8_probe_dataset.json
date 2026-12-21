@@ -1,0 +1,1929 @@
+{
+ "doc_chars": 90746,
+ "doc_tokens_est": 25927,
+ "sections": [
+  {
+   "sec": "S01",
+   "topic": "domestic airfare",
+   "item": "flight ticket",
+   "level": "junior staff",
+   "limit": 200,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S02",
+   "topic": "domestic airfare",
+   "item": "flight ticket",
+   "level": "manager",
+   "limit": 260,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S03",
+   "topic": "hotel lodging",
+   "item": "hotel night",
+   "level": "senior staff",
+   "limit": 1200,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S04",
+   "topic": "hotel lodging",
+   "item": "hotel night",
+   "level": "director",
+   "limit": 1560,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S05",
+   "topic": "meal allowance",
+   "item": "daily meals",
+   "level": "manager",
+   "limit": 500,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S06",
+   "topic": "meal allowance",
+   "item": "daily meals",
+   "level": "junior staff",
+   "limit": 650,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S07",
+   "topic": "ground transport",
+   "item": "taxi rides",
+   "level": "director",
+   "limit": 600,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S08",
+   "topic": "ground transport",
+   "item": "taxi rides",
+   "level": "senior staff",
+   "limit": 900,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S09",
+   "topic": "training course",
+   "item": "course fee",
+   "level": "junior staff",
+   "limit": 300,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S10",
+   "topic": "training course",
+   "item": "course fee",
+   "level": "manager",
+   "limit": 600,
+   "exc": "client-facing travel"
+  },
+  {
+   "sec": "S11",
+   "topic": "conference fee",
+   "item": "conference registration",
+   "level": "senior staff",
+   "limit": 2500,
+   "exc": "emergency operations"
+  },
+  {
+   "sec": "S12",
+   "topic": "conference fee",
+   "item": "conference registration",
+   "level": "director",
+   "limit": 4500,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S13",
+   "topic": "equipment purchase",
+   "item": "device purchase",
+   "level": "manager",
+   "limit": 2500,
+   "exc": "client-facing travel"
+  },
+  {
+   "sec": "S14",
+   "topic": "equipment purchase",
+   "item": "device purchase",
+   "level": "junior staff",
+   "limit": 3750,
+   "exc": "emergency operations"
+  },
+  {
+   "sec": "S15",
+   "topic": "software license",
+   "item": "software subscription",
+   "level": "director",
+   "limit": 400,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S16",
+   "topic": "software license",
+   "item": "software subscription",
+   "level": "senior staff",
+   "limit": 800,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S17",
+   "topic": "overtime meal",
+   "item": "overtime dinner",
+   "level": "junior staff",
+   "limit": 2500,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S18",
+   "topic": "overtime meal",
+   "item": "overtime dinner",
+   "level": "manager",
+   "limit": 3750,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S19",
+   "topic": "client entertainment",
+   "item": "client dinner",
+   "level": "senior staff",
+   "limit": 3000,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S20",
+   "topic": "client entertainment",
+   "item": "client dinner",
+   "level": "director",
+   "limit": 3900,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S21",
+   "topic": "office supplies",
+   "item": "stationery order",
+   "level": "manager",
+   "limit": 200,
+   "exc": "quarter-end closing"
+  },
+  {
+   "sec": "S22",
+   "topic": "office supplies",
+   "item": "stationery order",
+   "level": "junior staff",
+   "limit": 300,
+   "exc": "client-facing travel"
+  },
+  {
+   "sec": "S23",
+   "topic": "courier shipping",
+   "item": "courier parcel",
+   "level": "director",
+   "limit": 2500,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S24",
+   "topic": "courier shipping",
+   "item": "courier parcel",
+   "level": "senior staff",
+   "limit": 4500,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S25",
+   "topic": "mobile phone bill",
+   "item": "phone bill",
+   "level": "junior staff",
+   "limit": 2500,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S26",
+   "topic": "mobile phone bill",
+   "item": "phone bill",
+   "level": "manager",
+   "limit": 4500,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S27",
+   "topic": "home internet",
+   "item": "internet bill",
+   "level": "senior staff",
+   "limit": 300,
+   "exc": "client-facing travel"
+  },
+  {
+   "sec": "S28",
+   "topic": "home internet",
+   "item": "internet bill",
+   "level": "director",
+   "limit": 600,
+   "exc": "emergency operations"
+  },
+  {
+   "sec": "S29",
+   "topic": "gym membership",
+   "item": "gym fee",
+   "level": "manager",
+   "limit": 3000,
+   "exc": "quarter-end closing"
+  },
+  {
+   "sec": "S30",
+   "topic": "gym membership",
+   "item": "gym fee",
+   "level": "junior staff",
+   "limit": 5400,
+   "exc": "quarter-end closing"
+  },
+  {
+   "sec": "S31",
+   "topic": "medical checkup",
+   "item": "health screening",
+   "level": "director",
+   "limit": 2500,
+   "exc": "quarter-end closing"
+  },
+  {
+   "sec": "S32",
+   "topic": "medical checkup",
+   "item": "health screening",
+   "level": "senior staff",
+   "limit": 3750,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S33",
+   "topic": "childcare subsidy",
+   "item": "childcare fee",
+   "level": "junior staff",
+   "limit": 2000,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S34",
+   "topic": "childcare subsidy",
+   "item": "childcare fee",
+   "level": "manager",
+   "limit": 3600,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S35",
+   "topic": "relocation allowance",
+   "item": "moving cost",
+   "level": "senior staff",
+   "limit": 1000,
+   "exc": "emergency operations"
+  },
+  {
+   "sec": "S36",
+   "topic": "relocation allowance",
+   "item": "moving cost",
+   "level": "director",
+   "limit": 2000,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S37",
+   "topic": "visa fee",
+   "item": "visa application",
+   "level": "manager",
+   "limit": 400,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S38",
+   "topic": "visa fee",
+   "item": "visa application",
+   "level": "junior staff",
+   "limit": 600,
+   "exc": "emergency operations"
+  },
+  {
+   "sec": "S39",
+   "topic": "translation service",
+   "item": "translation job",
+   "level": "director",
+   "limit": 1000,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S40",
+   "topic": "translation service",
+   "item": "translation job",
+   "level": "senior staff",
+   "limit": 1300,
+   "exc": "client-facing travel"
+  },
+  {
+   "sec": "S41",
+   "topic": "printing service",
+   "item": "print job",
+   "level": "junior staff",
+   "limit": 300,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S42",
+   "topic": "printing service",
+   "item": "print job",
+   "level": "manager",
+   "limit": 600,
+   "exc": "quarter-end closing"
+  },
+  {
+   "sec": "S43",
+   "topic": "venue rental",
+   "item": "meeting venue",
+   "level": "senior staff",
+   "limit": 300,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S44",
+   "topic": "venue rental",
+   "item": "meeting venue",
+   "level": "director",
+   "limit": 390,
+   "exc": "regulatory deadline"
+  },
+  {
+   "sec": "S45",
+   "topic": "catering service",
+   "item": "catering order",
+   "level": "manager",
+   "limit": 2000,
+   "exc": "emergency operations"
+  },
+  {
+   "sec": "S46",
+   "topic": "catering service",
+   "item": "catering order",
+   "level": "junior staff",
+   "limit": 3000,
+   "exc": "executive-sponsored event"
+  },
+  {
+   "sec": "S47",
+   "topic": "car rental",
+   "item": "rental car day",
+   "level": "director",
+   "limit": 1000,
+   "exc": "approved project work"
+  },
+  {
+   "sec": "S48",
+   "topic": "car rental",
+   "item": "rental car day",
+   "level": "senior staff",
+   "limit": 1500,
+   "exc": "executive-sponsored event"
+  }
+ ],
+ "items": [
+  {
+   "id": 0,
+   "text": "A specialist employee asks reimbursement of 680 CNY for software subscription, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 1440 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S16"
+  },
+  {
+   "id": 1,
+   "text": "A VP employee asks reimbursement of 59 USD for software subscription, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 360 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S15"
+  },
+  {
+   "id": 2,
+   "text": "A VP employee asks reimbursement of 558 USD for client dinner, mentioning regulatory deadline but without prior approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S20"
+  },
+  {
+   "id": 3,
+   "text": "Claim filed by VP for software subscription totalling 520 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 160 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S15"
+  },
+  {
+   "id": 4,
+   "text": "Expense report: VP, hotel night, 280 CNY. Prior approved claims this month in this category: 2652 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S04"
+  },
+  {
+   "id": 5,
+   "text": "specialist submitted a internet bill claim of 52 USD, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S27"
+  },
+  {
+   "id": 6,
+   "text": "Claim filed by team lead for device purchase totalling 2125 CNY, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 4500 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S13"
+  },
+  {
+   "id": 7,
+   "text": "A associate employee asks reimbursement of 390 CNY for stationery order. Prior approved claims this month in this category: 270 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S22"
+  },
+  {
+   "id": 8,
+   "text": "team lead submitted a overtime dinner claim of 3375 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 6375 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S18"
+  },
+  {
+   "id": 9,
+   "text": "associate submitted a phone bill claim of 1500 CNY. Prior approved claims this month in this category: 1000 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S25"
+  },
+  {
+   "id": 10,
+   "text": "A associate employee asks reimbursement of 71 USD for visa application. Prior approved claims this month in this category: 240 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S38"
+  },
+  {
+   "id": 11,
+   "text": "Claim filed by specialist for internet bill totalling 375 CNY, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S27"
+  },
+  {
+   "id": 12,
+   "text": "specialist submitted a meeting venue claim of 29 USD, with prior written approval for a different project. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S43"
+  },
+  {
+   "id": 13,
+   "text": "Claim filed by VP for conference registration totalling 688 USD, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 8775 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S12"
+  },
+  {
+   "id": 14,
+   "text": "A team lead employee asks reimbursement of 140 CNY for stationery order. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S21"
+  },
+  {
+   "id": 15,
+   "text": "specialist submitted a courier parcel claim of 2700 CNY. Prior approved claims this month in this category: 4050 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S24"
+  },
+  {
+   "id": 16,
+   "text": "A associate employee asks reimbursement of 375 CNY for print job, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S41"
+  },
+  {
+   "id": 17,
+   "text": "Expense report: VP, conference registration, 669 USD, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S12"
+  },
+  {
+   "id": 18,
+   "text": "A specialist employee asks reimbursement of 125 CNY for conference registration. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S11"
+  },
+  {
+   "id": 19,
+   "text": "Claim filed by associate for gym fee totalling 5238 CNY. Prior approved claims this month in this category: 2160 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S30"
+  },
+  {
+   "id": 20,
+   "text": "A VP employee asks reimbursement of 1147 CNY for conference registration. Prior approved claims this month in this category: 7650 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S12"
+  },
+  {
+   "id": 21,
+   "text": "Claim filed by associate for phone bill totalling 1487 CNY. Prior approved claims this month in this category: 3250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S25"
+  },
+  {
+   "id": 22,
+   "text": "Expense report: team lead, print job, 660 CNY, mentioning quarter-end closing but without prior approval. Prior approved claims this month in this category: 780 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S42"
+  },
+  {
+   "id": 23,
+   "text": "specialist submitted a meeting venue claim of 315 CNY, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S43"
+  },
+  {
+   "id": 24,
+   "text": "Claim filed by associate for overtime dinner totalling 2675 CNY, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 1000 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S17"
+  },
+  {
+   "id": 25,
+   "text": "A specialist employee asks reimbursement of 1455 CNY for rental car day. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S48"
+  },
+  {
+   "id": 26,
+   "text": "A associate employee asks reimbursement of 167 USD for childcare fee. Prior approved claims this month in this category: 1800 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S33"
+  },
+  {
+   "id": 27,
+   "text": "VP submitted a courier parcel claim of 450 CNY. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 28,
+   "text": "Expense report: team lead, gym fee, 145 CNY. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S29"
+  },
+  {
+   "id": 29,
+   "text": "Expense report: team lead, flight ticket, 37 USD. Prior approved claims this month in this category: 338 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S02"
+  },
+  {
+   "id": 30,
+   "text": "Expense report: VP, taxi rides, 89 USD. Prior approved claims this month in this category: 540 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S07"
+  },
+  {
+   "id": 31,
+   "text": "A team lead employee asks reimbursement of 104 USD for course fee, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 1020 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S10"
+  },
+  {
+   "id": 32,
+   "text": "specialist submitted a software subscription claim of 840 CNY, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 1560 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S16"
+  },
+  {
+   "id": 33,
+   "text": "associate submitted a visa application claim of 582 CNY. Prior approved claims this month in this category: 540 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S38"
+  },
+  {
+   "id": 34,
+   "text": "Expense report: associate, course fee, 10 CNY. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S09"
+  },
+  {
+   "id": 35,
+   "text": "team lead submitted a device purchase claim of 3125 CNY, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 3250 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S13"
+  },
+  {
+   "id": 36,
+   "text": "specialist submitted a taxi rides claim of 540 CNY. Prior approved claims this month in this category: 360 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S08"
+  },
+  {
+   "id": 37,
+   "text": "team lead submitted a daily meals claim of 90 USD, with prior written approval for a different project. Prior approved claims this month in this category: 975 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S05"
+  },
+  {
+   "id": 38,
+   "text": "Expense report: VP, hotel night, 1950 CNY, arising from approved project work with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S04"
+  },
+  {
+   "id": 39,
+   "text": "Expense report: team lead, visa application, 47 USD, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 720 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S37"
+  },
+  {
+   "id": 40,
+   "text": "Claim filed by associate for phone bill totalling 106 CNY. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S25"
+  },
+  {
+   "id": 41,
+   "text": "specialist submitted a health screening claim of 25 USD. Prior approved claims this month in this category: 7312 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S32"
+  },
+  {
+   "id": 42,
+   "text": "Claim filed by associate for flight ticket totalling 170 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 43,
+   "text": "Expense report: team lead, catering order, 1700 CNY, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 2600 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S45"
+  },
+  {
+   "id": 44,
+   "text": "A team lead employee asks reimbursement of 510 CNY for print job, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 1080 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S42"
+  },
+  {
+   "id": 45,
+   "text": "Claim filed by associate for catering order totalling 765 CNY. Prior approved claims this month in this category: 5100 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S46"
+  },
+  {
+   "id": 46,
+   "text": "A associate employee asks reimbursement of 71 USD for visa application. Prior approved claims this month in this category: 240 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S38"
+  },
+  {
+   "id": 47,
+   "text": "A VP employee asks reimbursement of 540 CNY for internet bill, with prior written approval for a different project. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S28"
+  },
+  {
+   "id": 48,
+   "text": "Claim filed by associate for childcare fee totalling 292 USD, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 1800 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S33"
+  },
+  {
+   "id": 49,
+   "text": "Expense report: VP, taxi rides, 630 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 780 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S07"
+  },
+  {
+   "id": 50,
+   "text": "A associate employee asks reimbursement of 292 USD for childcare fee, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 3900 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S33"
+  },
+  {
+   "id": 51,
+   "text": "A specialist employee asks reimbursement of 3090 CNY for client dinner. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S19"
+  },
+  {
+   "id": 52,
+   "text": "Expense report: team lead, flight ticket, 325 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 507 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S02"
+  },
+  {
+   "id": 53,
+   "text": "Claim filed by specialist for health screening totalling 4687 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 7312 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S32"
+  },
+  {
+   "id": 54,
+   "text": "Claim filed by team lead for flight ticket totalling 40 USD. Prior approved claims this month in this category: 104 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S02"
+  },
+  {
+   "id": 55,
+   "text": "Claim filed by specialist for meeting venue totalling 29 USD. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S43"
+  },
+  {
+   "id": 56,
+   "text": "specialist submitted a internet bill claim of 18 USD. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S27"
+  },
+  {
+   "id": 57,
+   "text": "Expense report: specialist, taxi rides, 129 USD. Prior approved claims this month in this category: 1530 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S08"
+  },
+  {
+   "id": 58,
+   "text": "A associate employee asks reimbursement of 651 USD for device purchase, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 1500 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S14"
+  },
+  {
+   "id": 59,
+   "text": "Claim filed by associate for course fee totalling 315 CNY, arising from approved project work with prior written approval. Prior approved claims this month in this category: 270 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S09"
+  },
+  {
+   "id": 60,
+   "text": "Expense report: team lead, overtime dinner, 4012 CNY, mentioning regulatory deadline but without prior approval. Prior approved claims this month in this category: 3375 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S18"
+  },
+  {
+   "id": 61,
+   "text": "Claim filed by specialist for conference registration totalling 295 USD, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 4500 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S11"
+  },
+  {
+   "id": 62,
+   "text": "Claim filed by specialist for courier parcel totalling 191 CNY. Prior approved claims this month in this category: 8775 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S24"
+  },
+  {
+   "id": 63,
+   "text": "Claim filed by VP for software subscription totalling 420 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 780 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S15"
+  },
+  {
+   "id": 64,
+   "text": "specialist submitted a courier parcel claim of 669 USD, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S24"
+  },
+  {
+   "id": 65,
+   "text": "Claim filed by VP for hotel night totalling 1560 CNY. Prior approved claims this month in this category: 1404 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S04"
+  },
+  {
+   "id": 66,
+   "text": "A team lead employee asks reimbursement of 269 USD for catering order. Prior approved claims this month in this category: 800 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S45"
+  },
+  {
+   "id": 67,
+   "text": "Expense report: team lead, device purchase, 2125 CNY. Prior approved claims this month in this category: 1000 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S13"
+  },
+  {
+   "id": 68,
+   "text": "A team lead employee asks reimbursement of 1 USD for stationery order. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S21"
+  },
+  {
+   "id": 69,
+   "text": "specialist submitted a taxi rides claim of 927 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 360 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S08"
+  },
+  {
+   "id": 70,
+   "text": "Expense report: associate, flight ticket, 8 USD. Prior approved claims this month in this category: 340 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 71,
+   "text": "team lead submitted a flight ticket claim of 2 USD. Prior approved claims this month in this category: 507 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S02"
+  },
+  {
+   "id": 72,
+   "text": "associate submitted a device purchase claim of 3862 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 6375 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S14"
+  },
+  {
+   "id": 73,
+   "text": "specialist submitted a courier parcel claim of 4050 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S24"
+  },
+  {
+   "id": 74,
+   "text": "A VP employee asks reimbursement of 4173 CNY for client dinner, mentioning regulatory deadline but without prior approval. Prior approved claims this month in this category: 1560 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S20"
+  },
+  {
+   "id": 75,
+   "text": "VP submitted a internet bill claim of 71 USD, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 1020 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S28"
+  },
+  {
+   "id": 76,
+   "text": "Expense report: specialist, hotel night, 1284 CNY, mentioning regulatory deadline but without prior approval. Prior approved claims this month in this category: 1080 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S03"
+  },
+  {
+   "id": 77,
+   "text": "Claim filed by specialist for rental car day totalling 1875 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 600 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S48"
+  },
+  {
+   "id": 78,
+   "text": "Expense report: associate, print job, 46 USD, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 270 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S41"
+  },
+  {
+   "id": 79,
+   "text": "Claim filed by team lead for gym fee totalling 150 CNY. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S29"
+  },
+  {
+   "id": 80,
+   "text": "A team lead employee asks reimbursement of 5850 CNY for phone bill, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S26"
+  },
+  {
+   "id": 81,
+   "text": "Claim filed by VP for hotel night totalling 1716 CNY. Prior approved claims this month in this category: 3042 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S04"
+  },
+  {
+   "id": 82,
+   "text": "specialist submitted a translation job claim of 186 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S40"
+  },
+  {
+   "id": 83,
+   "text": "VP submitted a rental car day claim of 600 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S47"
+  },
+  {
+   "id": 84,
+   "text": "Claim filed by specialist for client dinner totalling 3090 CNY. Prior approved claims this month in this category: 3900 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S19"
+  },
+  {
+   "id": 85,
+   "text": "Expense report: associate, device purchase, 547 USD, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 6375 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S14"
+  },
+  {
+   "id": 86,
+   "text": "Claim filed by team lead for stationery order totalling 28 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S21"
+  },
+  {
+   "id": 87,
+   "text": "Expense report: associate, overtime dinner, 121 CNY. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S17"
+  },
+  {
+   "id": 88,
+   "text": "A VP employee asks reimbursement of 88 USD for internet bill, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S28"
+  },
+  {
+   "id": 89,
+   "text": "VP submitted a courier parcel claim of 3125 CNY, arising from approved project work with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 90,
+   "text": "associate submitted a stationery order claim of 375 CNY, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S22"
+  },
+  {
+   "id": 91,
+   "text": "A specialist employee asks reimbursement of 58 CNY for hotel night. Prior approved claims this month in this category: 2340 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S03"
+  },
+  {
+   "id": 92,
+   "text": "Claim filed by VP for health screening totalling 1750 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S31"
+  },
+  {
+   "id": 93,
+   "text": "team lead submitted a visa application claim of 61 USD, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 160 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S37"
+  },
+  {
+   "id": 94,
+   "text": "VP submitted a meeting venue claim of 70 CNY. Prior approved claims this month in this category: 663 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S44"
+  },
+  {
+   "id": 95,
+   "text": "A team lead employee asks reimbursement of 1080 CNY for childcare fee. Prior approved claims this month in this category: 6120 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S34"
+  },
+  {
+   "id": 96,
+   "text": "Expense report: VP, meeting venue, 378 CNY. Prior approved claims this month in this category: 351 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S44"
+  },
+  {
+   "id": 97,
+   "text": "Claim filed by team lead for device purchase totalling 101 USD. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S13"
+  },
+  {
+   "id": 98,
+   "text": "team lead submitted a visa application claim of 340 CNY. Prior approved claims this month in this category: 360 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S37"
+  },
+  {
+   "id": 99,
+   "text": "team lead submitted a gym fee claim of 354 USD, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 3900 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S29"
+  },
+  {
+   "id": 100,
+   "text": "specialist submitted a moving cost claim of 1000 CNY. Prior approved claims this month in this category: 900 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S35"
+  },
+  {
+   "id": 101,
+   "text": "Expense report: associate, device purchase, 536 USD. Prior approved claims this month in this category: 3375 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S14"
+  },
+  {
+   "id": 102,
+   "text": "A team lead employee asks reimbursement of 3708 CNY for childcare fee, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 4680 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S34"
+  },
+  {
+   "id": 103,
+   "text": "A associate employee asks reimbursement of 291 CNY for stationery order. Prior approved claims this month in this category: 270 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S22"
+  },
+  {
+   "id": 104,
+   "text": "A specialist employee asks reimbursement of 300 CNY for moving cost. Prior approved claims this month in this category: 1700 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S35"
+  },
+  {
+   "id": 105,
+   "text": "A VP employee asks reimbursement of 1513 CNY for hotel night. Prior approved claims this month in this category: 1404 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S04"
+  },
+  {
+   "id": 106,
+   "text": "Expense report: team lead, catering order, 306 USD, mentioning emergency operations but without prior approval. Prior approved claims this month in this category: 3400 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S45"
+  },
+  {
+   "id": 107,
+   "text": "specialist submitted a internet bill claim of 52 USD, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S27"
+  },
+  {
+   "id": 108,
+   "text": "A team lead employee asks reimbursement of 14 USD for visa application. Prior approved claims this month in this category: 680 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S37"
+  },
+  {
+   "id": 109,
+   "text": "Expense report: team lead, course fee, 630 CNY, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S10"
+  },
+  {
+   "id": 110,
+   "text": "Claim filed by VP for client dinner totalling 3315 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S20"
+  },
+  {
+   "id": 111,
+   "text": "VP submitted a rental car day claim of 143 USD, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 900 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S47"
+  },
+  {
+   "id": 112,
+   "text": "VP submitted a moving cost claim of 2600 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 1800 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S36"
+  },
+  {
+   "id": 113,
+   "text": "A team lead employee asks reimbursement of 438 USD for gym fee, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 5100 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S29"
+  },
+  {
+   "id": 114,
+   "text": "Expense report: associate, daily meals, 88 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S06"
+  },
+  {
+   "id": 115,
+   "text": "Expense report: specialist, translation job, 1339 CNY. Prior approved claims this month in this category: 1690 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S40"
+  },
+  {
+   "id": 116,
+   "text": "Claim filed by team lead for childcare fee totalling 3780 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 1440 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S34"
+  },
+  {
+   "id": 117,
+   "text": "associate submitted a catering order claim of 2550 CNY. Prior approved claims this month in this category: 2700 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S46"
+  },
+  {
+   "id": 118,
+   "text": "A VP employee asks reimbursement of 727 CNY for courier parcel. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 119,
+   "text": "Expense report: associate, flight ticket, 210 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 80 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 120,
+   "text": "A specialist employee asks reimbursement of 50 CNY for moving cost. Prior approved claims this month in this category: 1950 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S35"
+  },
+  {
+   "id": 121,
+   "text": "Claim filed by VP for client dinner totalling 3783 CNY. Prior approved claims this month in this category: 1560 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S20"
+  },
+  {
+   "id": 122,
+   "text": "Claim filed by associate for catering order totalling 18 USD. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S46"
+  },
+  {
+   "id": 123,
+   "text": "Claim filed by VP for taxi rides totalling 75 USD, with prior written approval for a different project. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S07"
+  },
+  {
+   "id": 124,
+   "text": "associate submitted a gym fee claim of 728 USD. Prior approved claims this month in this category: 4860 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S30"
+  },
+  {
+   "id": 125,
+   "text": "VP submitted a translation job claim of 850 CNY, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 1300 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S39"
+  },
+  {
+   "id": 126,
+   "text": "Claim filed by team lead for flight ticket totalling 221 CNY. Prior approved claims this month in this category: 234 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S02"
+  },
+  {
+   "id": 127,
+   "text": "A specialist employee asks reimbursement of 315 CNY for internet bill, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 270 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S27"
+  },
+  {
+   "id": 128,
+   "text": "Claim filed by associate for gym fee totalling 825 USD. Prior approved claims this month in this category: 10530 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S30"
+  },
+  {
+   "id": 129,
+   "text": "Claim filed by specialist for courier parcel totalling 625 USD. Prior approved claims this month in this category: 4050 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S24"
+  },
+  {
+   "id": 130,
+   "text": "A team lead employee asks reimbursement of 18 CNY for print job. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S42"
+  },
+  {
+   "id": 131,
+   "text": "Expense report: team lead, phone bill, 4950 CNY. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S26"
+  },
+  {
+   "id": 132,
+   "text": "Claim filed by VP for software subscription totalling 58 USD, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 360 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S15"
+  },
+  {
+   "id": 133,
+   "text": "VP submitted a moving cost claim of 286 USD, mentioning regulatory deadline but without prior approval. Prior approved claims this month in this category: 2600 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S36"
+  },
+  {
+   "id": 134,
+   "text": "Claim filed by VP for rental car day totalling 146 USD, arising from approved project work with prior written approval. Prior approved claims this month in this category: 400 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S47"
+  },
+  {
+   "id": 135,
+   "text": "A associate employee asks reimbursement of 2550 CNY for catering order. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S46"
+  },
+  {
+   "id": 136,
+   "text": "Claim filed by associate for visa application totalling 24 USD. Prior approved claims this month in this category: 1020 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S38"
+  },
+  {
+   "id": 137,
+   "text": "specialist submitted a rental car day claim of 1605 CNY. Prior approved claims this month in this category: 600 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S48"
+  },
+  {
+   "id": 138,
+   "text": "Claim filed by team lead for print job totalling 89 USD, mentioning quarter-end closing but without prior approval. Prior approved claims this month in this category: 540 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S42"
+  },
+  {
+   "id": 139,
+   "text": "A specialist employee asks reimbursement of 375 USD for client dinner. Prior approved claims this month in this category: 5100 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S19"
+  },
+  {
+   "id": 140,
+   "text": "A associate employee asks reimbursement of 2750 CNY for phone bill, with prior written approval for a different project. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S25"
+  },
+  {
+   "id": 141,
+   "text": "Expense report: specialist, hotel night, 1284 CNY. Prior approved claims this month in this category: 480 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S03"
+  },
+  {
+   "id": 142,
+   "text": "team lead submitted a stationery order claim of 170 CNY. Prior approved claims this month in this category: 80 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S21"
+  },
+  {
+   "id": 143,
+   "text": "Expense report: associate, childcare fee, 1200 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S33"
+  },
+  {
+   "id": 144,
+   "text": "Claim filed by VP for moving cost totalling 14 USD. Prior approved claims this month in this category: 3900 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S36"
+  },
+  {
+   "id": 145,
+   "text": "specialist submitted a conference registration claim of 208 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S11"
+  },
+  {
+   "id": 146,
+   "text": "Expense report: specialist, moving cost, 1050 CNY, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 900 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S35"
+  },
+  {
+   "id": 147,
+   "text": "Expense report: specialist, meeting venue, 315 CNY, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 120 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S43"
+  },
+  {
+   "id": 148,
+   "text": "VP submitted a software subscription claim of 47 USD, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 680 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S15"
+  },
+  {
+   "id": 149,
+   "text": "Expense report: specialist, translation job, 108 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S40"
+  },
+  {
+   "id": 150,
+   "text": "Claim filed by specialist for client dinner totalling 2100 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S19"
+  },
+  {
+   "id": 151,
+   "text": "VP submitted a rental car day claim of 118 USD, arising from approved project work with prior written approval. Prior approved claims this month in this category: 1800 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S47"
+  },
+  {
+   "id": 152,
+   "text": "Claim filed by VP for translation job totalling 1000 CNY. Prior approved claims this month in this category: 900 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S39"
+  },
+  {
+   "id": 153,
+   "text": "A associate employee asks reimbursement of 180 CNY for flight ticket, with prior written approval for a different project. Prior approved claims this month in this category: 260 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 154,
+   "text": "A specialist employee asks reimbursement of 540 CNY for client dinner. Prior approved claims this month in this category: 5100 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S19"
+  },
+  {
+   "id": 155,
+   "text": "Claim filed by specialist for rental car day totalling 1545 CNY. Prior approved claims this month in this category: 600 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S48"
+  },
+  {
+   "id": 156,
+   "text": "team lead submitted a overtime dinner claim of 443 USD. Prior approved claims this month in this category: 3375 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S18"
+  },
+  {
+   "id": 157,
+   "text": "Expense report: specialist, internet bill, 35 USD, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 540 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S27"
+  },
+  {
+   "id": 158,
+   "text": "associate submitted a print job claim of 291 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S41"
+  },
+  {
+   "id": 159,
+   "text": "A associate employee asks reimbursement of 315 USD for gym fee. Prior approved claims this month in this category: 7020 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S30"
+  },
+  {
+   "id": 160,
+   "text": "A specialist employee asks reimbursement of 15 USD for conference registration. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S11"
+  },
+  {
+   "id": 161,
+   "text": "Expense report: VP, meeting venue, 351 CNY. Prior approved claims this month in this category: 663 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S44"
+  },
+  {
+   "id": 162,
+   "text": "A associate employee asks reimbursement of 63 USD for daily meals. Prior approved claims this month in this category: 1105 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S06"
+  },
+  {
+   "id": 163,
+   "text": "Expense report: VP, conference registration, 112 USD. Prior approved claims this month in this category: 7650 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S12"
+  },
+  {
+   "id": 164,
+   "text": "A VP employee asks reimbursement of 291 CNY for rental car day. Prior approved claims this month in this category: 1700 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S47"
+  },
+  {
+   "id": 165,
+   "text": "Expense report: team lead, course fee, 357 CNY. Prior approved claims this month in this category: 780 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S10"
+  },
+  {
+   "id": 166,
+   "text": "Expense report: specialist, conference registration, 1750 CNY, mentioning emergency operations but without prior approval. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S11"
+  },
+  {
+   "id": 167,
+   "text": "Expense report: team lead, daily meals, 25 CNY. Prior approved claims this month in this category: 975 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S05"
+  },
+  {
+   "id": 168,
+   "text": "specialist submitted a translation job claim of 546 CNY. Prior approved claims this month in this category: 1690 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S40"
+  },
+  {
+   "id": 169,
+   "text": "VP submitted a software subscription claim of 520 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S15"
+  },
+  {
+   "id": 170,
+   "text": "A specialist employee asks reimbursement of 255 CNY for meeting venue, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S43"
+  },
+  {
+   "id": 171,
+   "text": "A specialist employee asks reimbursement of 291 CNY for meeting venue. Prior approved claims this month in this category: 120 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S43"
+  },
+  {
+   "id": 172,
+   "text": "specialist submitted a hotel night claim of 172 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S03"
+  },
+  {
+   "id": 173,
+   "text": "team lead submitted a daily meals claim of 425 CNY, arising from approved project work with prior written approval. Prior approved claims this month in this category: 900 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S05"
+  },
+  {
+   "id": 174,
+   "text": "Claim filed by associate for overtime dinner totalling 3250 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S17"
+  },
+  {
+   "id": 175,
+   "text": "specialist submitted a taxi rides claim of 611 CNY. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S08"
+  },
+  {
+   "id": 176,
+   "text": "A specialist employee asks reimbursement of 3090 CNY for client dinner, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 3900 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S19"
+  },
+  {
+   "id": 177,
+   "text": "VP submitted a courier parcel claim of 3125 CNY, arising from approved project work with prior written approval. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 178,
+   "text": "Claim filed by specialist for software subscription totalling 720 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 1360 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S16"
+  },
+  {
+   "id": 179,
+   "text": "Expense report: team lead, stationery order, 250 CNY, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S21"
+  },
+  {
+   "id": 180,
+   "text": "Claim filed by associate for childcare fee totalling 1400 CNY. Prior approved claims this month in this category: 2600 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S33"
+  },
+  {
+   "id": 181,
+   "text": "VP submitted a internet bill claim of 750 CNY, arising from emergency operations with prior written approval. Prior approved claims this month in this category: 240 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S28"
+  },
+  {
+   "id": 182,
+   "text": "A team lead employee asks reimbursement of 125 CNY for device purchase. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S13"
+  },
+  {
+   "id": 183,
+   "text": "Expense report: VP, internet bill, 81 USD. Prior approved claims this month in this category: 540 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S28"
+  },
+  {
+   "id": 184,
+   "text": "Expense report: VP, translation job, 97 USD. Prior approved claims this month in this category: 1300 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S39"
+  },
+  {
+   "id": 185,
+   "text": "associate submitted a daily meals claim of 552 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S06"
+  },
+  {
+   "id": 186,
+   "text": "Expense report: associate, course fee, 46 USD. Prior approved claims this month in this category: 120 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S09"
+  },
+  {
+   "id": 187,
+   "text": "Claim filed by team lead for print job totalling 153 CNY. Prior approved claims this month in this category: 1020 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S42"
+  },
+  {
+   "id": 188,
+   "text": "Claim filed by associate for catering order totalling 1260 CNY. Prior approved claims this month in this category: 3900 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S46"
+  },
+  {
+   "id": 189,
+   "text": "Claim filed by associate for daily meals totalling 90 USD. Prior approved claims this month in this category: 260 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S06"
+  },
+  {
+   "id": 190,
+   "text": "A VP employee asks reimbursement of 50 CNY for translation job. Prior approved claims this month in this category: 1950 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S39"
+  },
+  {
+   "id": 191,
+   "text": "A specialist employee asks reimbursement of 1875 CNY for rental car day, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S48"
+  },
+  {
+   "id": 192,
+   "text": "associate submitted a childcare fee claim of 2000 CNY. Prior approved claims this month in this category: 1800 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S33"
+  },
+  {
+   "id": 193,
+   "text": "Expense report: associate, overtime dinner, 365 USD, arising from approved project work with prior written approval. Prior approved claims this month in this category: 2250 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S17"
+  },
+  {
+   "id": 194,
+   "text": "Expense report: VP, meeting venue, 57 USD, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 156 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S44"
+  },
+  {
+   "id": 195,
+   "text": "team lead submitted a catering order claim of 1400 CNY. Prior approved claims this month in this category: 3400 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S45"
+  },
+  {
+   "id": 196,
+   "text": "team lead submitted a childcare fee claim of 2142 CNY. Prior approved claims this month in this category: 4680 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S34"
+  },
+  {
+   "id": 197,
+   "text": "VP submitted a health screening claim of 434 USD, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S31"
+  },
+  {
+   "id": 198,
+   "text": "A VP employee asks reimbursement of 1200 CNY for moving cost. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S36"
+  },
+  {
+   "id": 199,
+   "text": "Expense report: team lead, gym fee, 429 USD, with prior written approval for a different project. Prior approved claims this month in this category: 5100 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S29"
+  },
+  {
+   "id": 200,
+   "text": "Expense report: associate, stationery order, 52 USD, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S22"
+  },
+  {
+   "id": 201,
+   "text": "Expense report: associate, gym fee, 938 USD, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 7020 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S30"
+  },
+  {
+   "id": 202,
+   "text": "Expense report: VP, taxi rides, 104 USD, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S07"
+  },
+  {
+   "id": 203,
+   "text": "Claim filed by VP for meeting venue totalling 487 CNY, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 760 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S44"
+  },
+  {
+   "id": 204,
+   "text": "Expense report: associate, course fee, 321 CNY, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S09"
+  },
+  {
+   "id": 205,
+   "text": "VP submitted a client dinner claim of 325 USD. Prior approved claims this month in this category: 1560 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S20"
+  },
+  {
+   "id": 206,
+   "text": "Expense report: team lead, gym fee, 3090 CNY. Prior approved claims this month in this category: 5850 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S29"
+  },
+  {
+   "id": 207,
+   "text": "Expense report: specialist, health screening, 3187 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 7312 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S32"
+  },
+  {
+   "id": 208,
+   "text": "A VP employee asks reimbursement of 358 USD for courier parcel, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 1000 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 209,
+   "text": "A VP employee asks reimbursement of 81 USD for internet bill. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S28"
+  },
+  {
+   "id": 210,
+   "text": "VP submitted a health screening claim of 727 CNY. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S31"
+  },
+  {
+   "id": 211,
+   "text": "A team lead employee asks reimbursement of 3937 CNY for overtime dinner, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 6375 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S18"
+  },
+  {
+   "id": 212,
+   "text": "Expense report: specialist, translation job, 1261 CNY. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S40"
+  },
+  {
+   "id": 213,
+   "text": "Claim filed by VP for health screening totalling 434 USD, arising from quarter-end closing with prior written approval. Prior approved claims this month in this category: 4250 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S31"
+  },
+  {
+   "id": 214,
+   "text": "team lead submitted a phone bill claim of 625 USD. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S26"
+  },
+  {
+   "id": 215,
+   "text": "A team lead employee asks reimbursement of 3708 CNY for childcare fee, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 3240 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S34"
+  },
+  {
+   "id": 216,
+   "text": "Expense report: team lead, daily meals, 74 USD. Prior approved claims this month in this category: 450 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S05"
+  },
+  {
+   "id": 217,
+   "text": "A VP employee asks reimbursement of 1487 CNY for courier parcel. Prior approved claims this month in this category: 3250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 218,
+   "text": "associate submitted a device purchase claim of 4012 CNY, mentioning emergency operations but without prior approval. Prior approved claims this month in this category: 4875 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S14"
+  },
+  {
+   "id": 219,
+   "text": "A associate employee asks reimbursement of 780 CNY for visa application, with prior written approval for a different project. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S38"
+  },
+  {
+   "id": 220,
+   "text": "Expense report: associate, visa application, 92 USD. Prior approved claims this month in this category: 1170 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S38"
+  },
+  {
+   "id": 221,
+   "text": "A team lead employee asks reimbursement of 606 USD for phone bill. Prior approved claims this month in this category: 4050 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S26"
+  },
+  {
+   "id": 222,
+   "text": "associate submitted a print job claim of 321 CNY, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S41"
+  },
+  {
+   "id": 223,
+   "text": "Expense report: associate, phone bill, 2675 CNY, with prior written approval for a different project. Prior approved claims this month in this category: 1000 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S25"
+  },
+  {
+   "id": 224,
+   "text": "A associate employee asks reimbursement of 210 CNY for flight ticket, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 260 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 225,
+   "text": "Claim filed by specialist for taxi rides totalling 129 USD, with prior written approval for a different project. Prior approved claims this month in this category: 1530 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S08"
+  },
+  {
+   "id": 226,
+   "text": "specialist submitted a health screening claim of 4875 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S32"
+  },
+  {
+   "id": 227,
+   "text": "Expense report: team lead, visa application, 280 CNY, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 680 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S37"
+  },
+  {
+   "id": 228,
+   "text": "Expense report: specialist, software subscription, 240 CNY. Prior approved claims this month in this category: 1360 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S16"
+  },
+  {
+   "id": 229,
+   "text": "associate submitted a flight ticket claim of 214 CNY, mentioning executive-sponsored event but without prior approval. Prior approved claims this month in this category: 180 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 230,
+   "text": "Expense report: VP, health screening, 1050 CNY. Prior approved claims this month in this category: 3250 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S31"
+  },
+  {
+   "id": 231,
+   "text": "Claim filed by VP for moving cost totalling 840 CNY. Prior approved claims this month in this category: 2600 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S36"
+  },
+  {
+   "id": 232,
+   "text": "Claim filed by VP for taxi rides totalling 510 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 1080 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S07"
+  },
+  {
+   "id": 233,
+   "text": "A VP employee asks reimbursement of 40 USD for translation job. Prior approved claims this month in this category: 1700 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S39"
+  },
+  {
+   "id": 234,
+   "text": "Expense report: associate, course fee, 255 CNY, arising from approved project work with prior written approval. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S09"
+  },
+  {
+   "id": 235,
+   "text": "team lead submitted a catering order claim of 236 USD. Prior approved claims this month in this category: 1800 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S45"
+  },
+  {
+   "id": 236,
+   "text": "Expense report: associate, flight ticket, 250 CNY, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 80 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 237,
+   "text": "Expense report: associate, overtime dinner, 382 USD, mentioning approved project work but without prior approval. Prior approved claims this month in this category: 1000 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S17"
+  },
+  {
+   "id": 238,
+   "text": "A team lead employee asks reimbursement of 225 CNY for phone bill. Prior approved claims this month in this category: 8775 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S26"
+  },
+  {
+   "id": 239,
+   "text": "A team lead employee asks reimbursement of 630 CNY for course fee, arising from client-facing travel with prior written approval. Prior approved claims this month in this category: 540 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S10"
+  },
+  {
+   "id": 240,
+   "text": "A associate employee asks reimbursement of 390 CNY for stationery order, mentioning client-facing travel but without prior approval. Prior approved claims this month in this category: 390 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S22"
+  },
+  {
+   "id": 241,
+   "text": "team lead submitted a daily meals claim of 21 USD. Prior approved claims this month in this category: 850 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S05"
+  },
+  {
+   "id": 242,
+   "text": "Claim filed by VP for conference registration totalling 1147 CNY. Prior approved claims this month in this category: 7650 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S12"
+  },
+  {
+   "id": 243,
+   "text": "Claim filed by team lead for overtime dinner totalling 547 USD, arising from regulatory deadline with prior written approval. Prior approved claims this month in this category: 6375 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S18"
+  },
+  {
+   "id": 244,
+   "text": "Claim filed by associate for print job totalling 255 CNY. Prior approved claims this month in this category: 120 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S41"
+  },
+  {
+   "id": 245,
+   "text": "Expense report: specialist, moving cost, 1030 CNY, mentioning emergency operations but without prior approval. Prior approved claims this month in this category: 1700 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S35"
+  },
+  {
+   "id": 246,
+   "text": "Expense report: specialist, hotel night, 1236 CNY, mentioning regulatory deadline but without prior approval. Prior approved claims this month in this category: 1560 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S03"
+  },
+  {
+   "id": 247,
+   "text": "associate submitted a daily meals claim of 630 CNY. Prior approved claims this month in this category: 585 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S06"
+  },
+  {
+   "id": 248,
+   "text": "VP submitted a courier parcel claim of 1500 CNY. Prior approved claims this month in this category: 0 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S23"
+  },
+  {
+   "id": 249,
+   "text": "Expense report: specialist, health screening, 133 USD. Prior approved claims this month in this category: 6375 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S32"
+  },
+  {
+   "id": 250,
+   "text": "Expense report: specialist, translation job, 181 USD. Prior approved claims this month in this category: 520 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S40"
+  },
+  {
+   "id": 251,
+   "text": "Expense report: team lead, course fee, 153 CNY. Prior approved claims this month in this category: 1020 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S10"
+  },
+  {
+   "id": 252,
+   "text": "associate submitted a flight ticket claim of 84 CNY. Prior approved claims this month in this category: 260 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S01"
+  },
+  {
+   "id": 253,
+   "text": "A team lead employee asks reimbursement of 325 CNY for flight ticket, arising from executive-sponsored event with prior written approval. Prior approved claims this month in this category: 104 CNY.",
+   "truth_cat": "conditional",
+   "truth_sec": "S02"
+  },
+  {
+   "id": 254,
+   "text": "Claim filed by specialist for software subscription totalling 5 USD. Prior approved claims this month in this category: 1560 CNY.",
+   "truth_cat": "compliant",
+   "truth_sec": "S16"
+  },
+  {
+   "id": 255,
+   "text": "Claim filed by associate for stationery order totalling 270 CNY, mentioning client-facing travel but without prior approval. Prior approved claims this month in this category: 510 CNY.",
+   "truth_cat": "violation",
+   "truth_sec": "S22"
+  }
+ ],
+ "hash": "fadb2b88b264220846770b6660e31a34a9f635fc37cbeb4090181b8d966b5093"
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="354" viewBox="0 0 960 354" font-family="system-ui,sans-serif">
+<rect width="960" height="354" fill="#ffffff"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#263238" text-anchor="start">Experiment 8 probe: packed-32 quality does not collapse — DEAD</text>
+<text x="40" y="72" font-size="13" font-weight="400" fill="#607d8b" text-anchor="start">Uniform-heavy citation task: ~25.9k-token handbook, 256 claims, strict = category + section</text>
+<text x="40" y="127" font-size="13" font-weight="400" fill="#263238" text-anchor="start">packed32 strict</text>
+<rect x="260" y="110" width="499" height="24" rx="4" fill="#00C853"/>
+<text x="768.914" y="127" font-size="13" font-weight="700" fill="#263238" text-anchor="start">0.8047</text>
+<text x="40" y="175" font-size="13" font-weight="400" fill="#263238" text-anchor="start">chunked8 strict</text>
+<rect x="260" y="158" width="499" height="24" rx="4" fill="#29B6F6"/>
+<text x="768.914" y="175" font-size="13" font-weight="700" fill="#263238" text-anchor="start">0.8047</text>
+<text x="40" y="223" font-size="13" font-weight="400" fill="#263238" text-anchor="start">per-lane strict (n=64)</text>
+<rect x="260" y="206" width="446" height="24" rx="4" fill="#90A4AE"/>
+<text x="715.656" y="223" font-size="13" font-weight="700" fill="#263238" text-anchor="start">0.7188</text>
+<text x="40" y="264" font-size="14" font-weight="700" fill="#c62828" text-anchor="start">Gap chunked8 - packed32 = 0.0pp (collapse gate &gt;= +8pp; dead &lt; +3pp). Missing 0, crosstalk 0, section acc 1.000.</text>
+<text x="40" y="296" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Cost: packed32 RMB 0.0554 / 3.21s  vs  chunked8 RMB 0.0759 / 6.70s  vs  per-lane RMB 0.0828 / 18.11s (n=64).</text>
+<text x="40" y="324" font-size="13" font-weight="400" fill="#607d8b" text-anchor="start">Packed is cheapest and fastest; chunked isolation has no measurable quality advantage here. Probe only, single synthetic document.</text>
+</svg>

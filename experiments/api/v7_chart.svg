@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="system-ui,sans-serif">
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#263238">Experiment 7 probe: prediction regrouping below the bar - SEALED</text>
+<text x="40" y="72" font-size="13" fill="#607d8b">Same-truth pair rate by grouping signal</text>
+<text x="40" y="121" font-size="13" fill="#263238">Permutation baseline</text><rect x="420" y="105" width="34" height="24" rx="4" fill="#B0BEC5"/><text x="464" y="122" font-size="13" font-weight="700" fill="#263238">0.021</text>
+<text x="40" y="165" font-size="13" fill="#263238">Stage-1 prediction regroup (probe)</text><rect x="420" y="149" width="176" height="24" rx="4" fill="#FF5252"/><text x="606" y="166" font-size="13" font-weight="700" fill="#263238">0.110</text>
+<text x="40" y="209" font-size="13" fill="#263238">Input clustering (exp 6, zero gain)</text><rect x="420" y="193" width="280" height="24" rx="4" fill="#FFCA28"/><text x="710" y="210" font-size="13" font-weight="700" fill="#263238">0.175</text>
+<text x="40" y="253" font-size="13" fill="#263238">Oracle truth clustering (exp 5)</text><rect x="420" y="237" width="429" height="24" rx="4" fill="#00C853"/><text x="859" y="254" font-size="13" font-weight="700" fill="#263238">0.268</text>
+<text x="40" y="310" font-size="14" fill="#c62828" font-weight="700">Probe gate >0.175 failed. Main arms not run, per preregistration.</text><text x="40" y="345" font-size="13" fill="#263238">Relatedness is not in the intermediate conclusions either. Endgame: known-related batches only.</text></svg>

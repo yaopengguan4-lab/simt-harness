@@ -158,3 +158,14 @@ after one generator fix), yet S-in vs NS-in delta was -0.52pp
 Purity from shared candidate templates is not root-cause relatedness;
 shuffle gain depends on oracle-grade relatedness. Conservative spend
 RMB 3.673/4.2. Details v6_results.md.
+
+## Experiment 7: warp discipline vs free debate — probe fail, sealed
+Design v2 (user-approved landing: SIMT discipline itself as advantage;
+endgame clause accepted). Cheap-kill probe on fresh de-leaked 512-case
+set (audit passed, hash f1c9731b...): prediction-regroup same-truth
+pair rate 0.1099, below frozen gate >0.175 (input-clustering anchor;
+oracle 0.268; permutation baseline 0.0213). Stage-1 strict 0.0176.
+Per preregistration the full W/F/A3/R run was not executed.
+Conservative spend RMB 0.4249/7.5; balance 13.23 before/after.
+Verdict: premise dead, sealed; only known-related batches remain.
+Details v7_results.md.
